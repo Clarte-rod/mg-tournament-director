@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="シート管理モードで、在席と空席を確認し、待機者の案内や卓移動を行います。自分の大会でシート管理モードを作るにはEXが必要です。">
+  <title>卓・座席・Waitingを管理する | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">卓・座席・Waitingを管理する</span>
+    </nav>
+    <header class="detail-header">
+      <h1>卓・座席・Waitingを管理する</h1>
+      <p>シート管理モードで、在席と空席を確認し、待機者の案内や卓移動を行います。自分の大会でシート管理モードを作るにはEXが必要です。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/guide-tables.png"><img src="images/guide-tables.png" width="1440" height="900" alt="卓・Seat画面にTable 1からTable 3の在席・空席と操作ボタンが並ぶ"></a>
+        <figcaption>「プレイヤー管理」→「卓・Seat」で現在の席を確認します。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#setup">卓を準備し、座席を確認する</a></li>
+          <li><a href="#forecast">受付見込みを設定する</a></li>
+          <li><a href="#waiting">満席時にWaitingを管理する</a></li>
+          <li><a href="#move">卓移動を確定する</a></li>
+          <li><a href="#close">卓を閉鎖する</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="setup">
+          <h2>卓を準備し、座席を確認する</h2>
+          <ol>
+            <li>「大会設定」→「卓設定」で1卓の最大人数、目標人数、同時に稼働できる最大卓数を確認します。最大人数は席の上限、目標人数は配席や卓バランスの判断に使われます。</li>
+            <li>「プレイヤー管理」→「卓・Seat」の「卓管理」から「テーブル一覧」を開き、「新卓を作成」で卓を追加します。</li>
+            <li>座席の状態を確認します。通常モードでは、空席を押すと配席、在席Seatを押すと対象プレイヤーの操作が開きます。</li>
+          </ol>
+          <p>使わない席を除外する場合は「Seatブロックモード」を使います。受付開始前に、現場で使う卓名と座席数が合っているか確認します。</p>
+          <figure>
+            <a href="images/guide-table-settings.png"><img src="images/guide-table-settings.png" width="1440" height="900" alt="卓設定の最大人数、目標人数、稼働できる最大卓数の項目" loading="lazy"></a>
+            <figcaption>会場の卓数と座席に合わせて上限と目標を設定します。</figcaption>
+          </figure>
+        </section>
+
+        <section id="forecast">
+          <h2>受付見込みを設定する</h2>
+          <p>「プレイヤー管理」の「受付見込み」で、これから続く受付に合わせた配席・卓追加の目安を設定します。</p>
+          <dl class="screen-key">
+            <div><dt>待ちなし・単発受付</dt><dd>次の受付をその場で処理します。利用できる既存卓を優先して配席します。</dd></div>
+            <div><dt>概算人数あり</dt><dd>これから受付する人数の見込みを入力します。現在の在席数と合わせ、必要な卓の候補を判断します。</dd></div>
+            <div><dt>多数待機</dt><dd>人数を見積もりにくいほど受付が続く場合に使います。卓が目標人数に近づくと、新卓の候補が順に提案されます。</dd></div>
+          </dl>
+          <p>見込み人数を入れただけでは、Total EntriesやWaitingの整理番号は増えません。実際の受付はエントリー受付またはWaitingで記録します。</p>
+        </section>
+
+        <section id="waiting">
+          <h2>満席時にWaitingを管理する</h2>
+          <ol>
+            <li>すぐに席を用意できないときは、「プレイヤー管理」→「Waiting」で登録します。整理番号は自動で発行され、氏名やメモは任意です。</li>
+            <li>空席が出たら、Waitingの対象行から「着席」を選ぶか、「エントリー受付」→「Waitingから着席」で整理番号を選びます。</li>
+            <li>卓とSeatを確認して確定します。着席した人はWaitingから外れ、Total Entriesに加わります。</li>
+          </ol>
+          <p>最小の整理番号が基本候補ですが、案内する人はスタッフが判断できます。登録を取り消す場合は、対象の整理番号と氏名・メモを確認します。</p>
+          <figure>
+            <a href="images/guide-waiting.png"><img src="images/guide-waiting.png" width="1440" height="900" alt="整理番号順のWaiting一覧。各待機者の氏名、メモ、着席・取消ボタン" loading="lazy"></a>
+            <figcaption>EX TRIALの架空データです。着席する人の整理番号を確認します。</figcaption>
+          </figure>
+        </section>
+
+        <section id="move">
+          <h2>卓移動を確定する</h2>
+          <p>スタッフが特定の席を動かす場合は、「卓移動モード」で移動元の在席Seatと移動先の空席を選びます。卓の人数に偏りがある場合は、メッセージセンターに卓間バランシングの提案が出ます。</p>
+          <ol>
+            <li>提案を開いて、移動元の卓と必要な席数、移動先の候補を確認します。</li>
+            <li>移動先Seatを選んで確保し、現場で対象者に移動を案内します。</li>
+            <li>提案から変わった移動待ちのメッセージを開き、実際に移動した人の移動元Seatを選んで完了を記録します。</li>
+          </ol>
+          <p class="detail-note">卓移動の提案は、スタッフが確認して進めます。画面内の予約と、現場で全員が移ったことの確認は別の操作です。</p>
+          <figure>
+            <a href="images/guide-table-move.png"><img src="images/guide-table-move.png" width="1440" height="900" alt="卓間バランシング提案を開き、移動先の空席を選択する画面" loading="lazy"></a>
+            <figcaption>メッセージセンターの提案を開き、移動先の卓と必要な席数を確認します。</figcaption>
+          </figure>
+        </section>
+
+        <section id="close">
+          <h2>卓を閉鎖する</h2>
+          <p>人数が減って卓を減らせる場合は、メッセージセンターから卓閉鎖の提案を開くか、卓管理から対象の卓を選びます。</p>
+          <p>在席者がいる卓を閉じる場合は、人数分の移動先を確保してから現場で案内し、全員が移動したことを確認して卓閉鎖を完了します。空卓なら移動先の選択手順は省かれます。</p>
+        </section>
+        <p class="related-link">次に読む　<a href="entry.html#seat">着席時の受付を確認する →</a></p>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>

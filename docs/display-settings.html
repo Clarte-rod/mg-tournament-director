@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="会場向けのタイマーを、客席から読みやすく調整します。実際に映す前にライブプレビューで文字、配色、お知らせ、音を確認できます。">
+  <title>表示のカスタマイズと通知音 | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">表示のカスタマイズと通知音</span>
+    </nav>
+    <header class="detail-header">
+      <h1>表示のカスタマイズと通知音</h1>
+      <p>会場向けのタイマーを、客席から読みやすく調整します。実際に映す前にライブプレビューで文字、配色、お知らせ、音を確認できます。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/participant-display-preview.png"><img src="images/participant-display-preview.png" width="1440" height="900" alt="表示項目の設定と実際の大会データを表示するライブプレビュー"></a>
+        <figcaption>「クロック設定」→「表示・音声」で設定しながら参加者向け表示を確認します。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#layout">表示項目と読みやすさを調整する</a></li>
+          <li><a href="#theme">テーマカラー・背景・ロゴを変える</a></li>
+          <li><a href="#ticker">会場へのお知らせを流す（Plus以上）</a></li>
+          <li><a href="#sound">レベル遷移・終了の通知音を確認する</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="layout">
+          <h2>表示項目と読みやすさを調整する</h2>
+          <ol>
+            <li>「クロック設定」→「表示・音声」を開き、プレビュー右上で対象ディスプレイを選びます。</li>
+            <li>「表示項目」で、平均Stackや総点数の形式、Prize、受付締切、Waitingなどを選びます。Waitingはシート管理モードの項目です。</li>
+            <li>Plus以上では「文字・レイアウト」で残り時間やブラインドの大きさ、余白を調整できます。実際の客席から読みやすいかも確認します。</li>
+          </ol>
+        </section>
+
+        <section id="theme">
+          <h2>テーマカラー・背景・ロゴを変える</h2>
+          <p>「テーマカラー」で組み込みのプリセットを選びます。Plus以上では自由な色指定とカスタムプリセットが使えます。「背景・ロゴ」では、背景画像や大会ロゴを選び、位置や大きさをプレビューで調整できます。</p>
+          <p>背景やロゴを追加したら、残り時間やブラインドの文字が埋もれていないか、実際の表示先を選んで確認します。</p>
+          <figure>
+            <a href="images/guide-clock-theme.png"><img src="images/guide-clock-theme.png" width="1440" height="900" alt="テーマカラー設定のプリセットとライブプレビュー" loading="lazy"></a>
+            <figcaption>配色を変えたときの文字の見え方を確認できます。</figcaption>
+          </figure>
+        </section>
+
+        <section id="ticker">
+          <h2>会場へのお知らせを流す（Plus以上）</h2>
+          <p>「ティッカー」を開き、お知らせを入力して「表示する」を有効にすると、タイマーの下部に表示されます。たとえば受付場所の変更や落とし物のお知らせに使えます。</p>
+          <p>特定のLevelやBreakでだけ出したい案内には、<a href="structure.html#memo-mix">ストラクチャーの行メモ</a>を使います。大会全体のティッカーと現在行のメモが両方有効なら、どちらも画面下部に表示されます。</p>
+          <figure>
+            <a href="images/guide-clock-ticker.png"><img src="images/guide-clock-ticker.png" width="1440" height="900" alt="ティッカー設定の表示切替、内容入力欄と会場向けプレビュー" loading="lazy"></a>
+            <figcaption>大会全体のお知らせの表示を切り替えられます。</figcaption>
+          </figure>
+        </section>
+
+        <section id="sound">
+          <h2>レベル遷移・終了の通知音を確認する</h2>
+          <ol>
+            <li>「表示・音声」の「通知音」を開き、OS既定の出力か、会場向けに使う出力デバイスを確認します。</li>
+            <li>Level遷移音とTimer終了音を試聴します。Freeでは組み込み既定音を利用できます。</li>
+            <li>Plus以上で独自音を使う場合は、使いたいMP3またはWAVを選び、当日に使うスピーカーで試聴します。</li>
+          </ol>
+          <p>音が聞こえないときは、OSの出力先と会場スピーカー側の音量も確認します。</p>
+          <figure>
+            <a href="images/guide-clock-sound.png"><img src="images/guide-clock-sound.png" width="1440" height="900" alt="通知音の出力デバイス、Level遷移音と終了音の設定・試聴ボタン" loading="lazy"></a>
+            <figcaption>レベル切替時とタイマー終了時の音を別々に確認します。</figcaption>
+          </figure>
+        </section>
+        <p class="related-link">次に読む　<a href="participant-display.html#open">会場モニターにタイマーを映す →</a></p>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>

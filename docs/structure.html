@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="進行表には通常レベルと休憩を上から順番に並べます。開催前に時間とブラインドを決め、必要な場合はレイトレジストの締切を設定します。">
+  <title>ブラインド・休憩・受付締切 | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">ブラインド・休憩・受付締切</span>
+    </nav>
+    <header class="detail-header">
+      <h1>ブラインド・休憩・受付締切</h1>
+      <p>進行表には通常レベルと休憩を上から順番に並べます。開催前に時間とブラインドを決め、必要な場合はレイトレジストの締切を設定します。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/create-structure.png"><img src="images/create-structure.png" width="1440" height="900" alt="ストラクチャー編集画面の通常Level、Break、レイトレジスト締切の設定"></a>
+        <figcaption>「構成・プライズ」→「ストラクチャー」で大会の進行表を編集します。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#levels">レベルと休憩を組む</a></li>
+          <li><a href="#memo-mix">レベルメモとMIXの種目</a></li>
+          <li><a href="#late-registration">レイトレジストの締切を設定する</a></li>
+          <li><a href="#templates">別の大会に進行表を流用する</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="levels">
+          <h2>レベルと休憩を組む</h2>
+          <ol>
+            <li>「構成・プライズ」→「ストラクチャー」を開きます。</li>
+            <li>「通常Levelを追加」を押し、SB・BB・Ante・予定時間（分）を入力します。休憩を入れるときは「Breakを追加」を押し、予定時間を入力します。</li>
+            <li>「上へ」「下へ」で進行順を整え、最初のレベルから最後の行まで確認します。LevelとBreakは種類ごとに自動で番号が振られます。</li>
+            <li>「Structureを確定」を押します。最初の通常Levelが設定されると、タイマーを開始できるようになります。</li>
+          </ol>
+        </section>
+
+        <section id="memo-mix">
+          <h2>レベルメモとMIXの種目</h2>
+          <dl class="screen-key">
+            <div><dt>会場へメモを表示する</dt><dd>該当行のメモを書き、「参加者向け表示にメモを出す」を有効にします。たとえばBreakの行に再開予定や案内を書いておくと、その休憩中に表示できます。</dd></div>
+            <div><dt>MIXの種目を指定する</dt><dd>大会作成時にMIXを選ぶと、通常レベルで種目を設定できます。種目に合わせてブラインドなどを入力し、参加者向け表示で切り替わり方を確認します。</dd></div>
+          </dl>
+          <p>進行中の現在行を編集する場合は、確定前に確認が表示されます。稼働中は経過時間を維持したまま残り時間が変わるので、確定後にレベルと残り時間を確認します。</p>
+        </section>
+
+        <section id="late-registration">
+          <h2>レイトレジストの締切を設定する</h2>
+          <p>「レイトレジスト締切Level / Break」で、受付を終了する行を選びます。設定後は参加者向け画面の「LATE REGISTRATION」で締切と残り時間を確認できます。大会に合わせて参加者向け表示の表示項目も選べます。</p>
+          <p>シート管理モードで予定より早く受付を終える場合は、「大会設定」→「受付」の「受付を早期締切」を使います。予定締切より前に早期締切を解除するときも、同じ画面で「受付を再開」を選びます。</p>
+          <figure>
+            <a href="images/guide-registration.png"><img src="images/guide-registration.png" width="1440" height="900" alt="シート管理モードの受付設定。受付状態と早期締切の操作" loading="lazy"></a>
+            <figcaption>予定の締切と、当日の受付状態を確認できます。</figcaption>
+          </figure>
+        </section>
+
+        <section id="templates">
+          <h2>別の大会に進行表を流用する</h2>
+          <p>Plus以上では「構成・プライズ」→「CSV・エクスポート」でストラクチャーCSVを出力し、別大会へ取り込めます。取り込みは進行表を全置換するので、操作前に対象の大会とCSVを確認します。</p>
+          <p>開始後に取り込むと、警告を確認したあとで進行表を置き換え、タイマーの進行を破棄して大会を開始前に戻します。詳しい手順は <a href="files.html#csv">CSVの入出力</a>にあります。</p>
+        </section>
+        <p class="related-link">次に読む　<a href="timer.html">設定したレベルでタイマーを動かす →</a></p>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>
