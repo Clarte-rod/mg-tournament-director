@@ -29,6 +29,7 @@
       <p class="release-version">v0.1.0 テスト版 <time datetime="2026-12-16">2026年12月16日ビルド</time></p>
       <h1>ダウンロード</h1>
       <p>お使いのPCに合うインストーラーを選んで、MG Tournament Directorを試せます。</p>
+      <a class="download-editions-link" href="editions.html">Free・Plus・EXの機能比較を見る →</a>
     </header>
 
     <section class="download-section" aria-labelledby="choose">
@@ -94,10 +95,13 @@
     <section class="download-section" aria-labelledby="sha256">
       <h2 id="sha256">SHA-256でファイルを照合する（任意）</h2>
       <div class="checksum-check" id="checksum-check" hidden>
-        <h3>ファイルを選んで照合する</h3>
-        <p id="checksum-file-help">ダウンロードしたインストーラーを選ぶと、配布中の3種類と照合します。ファイルはこのブラウザー内で処理します。</p>
-        <label class="sr-only" for="checksum-file">照合するインストーラー</label>
-        <input class="checksum-file-picker" id="checksum-file" type="file" aria-describedby="checksum-file-help">
+        <h3>ダウンロードしたファイルを照合する</h3>
+        <p id="checksum-file-help">インストーラーを1つ選ぶか、下の枠にドロップしてください。照合はこのブラウザー内で行います。</p>
+        <div class="checksum-drop-zone" id="checksum-drop-zone">
+          <p id="checksum-drop-help">ここにファイルをドラッグ＆ドロップ</p>
+          <label class="sr-only" for="checksum-file">照合するインストーラー</label>
+          <input class="checksum-file-picker" id="checksum-file" type="file" aria-describedby="checksum-file-help">
+        </div>
         <p class="checksum-file-result" id="checksum-file-result" role="status"></p>
       </div>
       <h3>手動で照合する</h3>
