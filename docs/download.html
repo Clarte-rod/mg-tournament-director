@@ -7,6 +7,7 @@
   <title>ダウンロード | MG Tournament Director</title>
   <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
   <link rel="stylesheet" href="guide.css">
+  <script src="checksum-copy.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">本文へ移動</a>
@@ -31,7 +32,7 @@
 
     <section class="download-section" aria-labelledby="choose">
       <h2 id="choose">お使いのPCを選ぶ</h2>
-      <p class="detail-note">Windows版は未署名、Mac版は未公証です。WindowsのインストールとMac実機での起動は確認が残っています。まず練習用の大会でお試しください。 <a href="https://github.com/Clarte-rod/mg-tournament-director/releases/tag/v0.1.0-test.20261216">リリース情報・ファイルのSHA-256</a></p>
+      <p class="detail-note">Windows版は未署名、Mac版は未公証です。WindowsのインストールとMac実機での起動は確認が残っています。まず練習用の大会でお試しください。 <a href="https://github.com/Clarte-rod/mg-tournament-director/releases/tag/v0.1.0-test.20261216">リリース情報</a></p>
       <div class="platform-grid">
         <article class="platform-card">
           <div class="platform-card-title"><h3>Windows</h3><span>x64</span></div>
@@ -62,7 +63,7 @@
           <li><strong>Mac</strong>は画面左上のAppleメニューから「このMacについて」を開きます。「チップ」にAppleのチップ名が出ていればAppleシリコン版、「プロセッサ」がIntelならIntel版を選びます。 <a href="https://support.apple.com/ja-jp/116943">Appleの確認手順</a></li>
         </ul>
       </div>
-      <p class="checksum-link"><a href="#sha256">ダウンロードしたファイルのSHA-256を照合する（任意）</a></p>
+      <p class="checksum-link"><a href="#sha256">SHA-256の値と照合手順を見る（任意）</a></p>
     </section>
 
     <section class="download-section" aria-labelledby="install">
@@ -91,7 +92,37 @@
 
     <section class="download-section" aria-labelledby="sha256">
       <h2 id="sha256">SHA-256でファイルを照合する（任意）</h2>
-      <p>ファイルを開く前に、ダウンロードした中身が配布されたものと同じか確認できます。以下は「ダウンロード」フォルダに保存した場合の例です。保存先やファイル名が違う場合は、コマンドのパスを書き換えてください。</p>
+      <p>ダウンロードした版の欄を開き、コマンドで表示された値と64文字すべてを比べます。英字の大文字・小文字は区別しません。</p>
+      <div class="checksum-values">
+        <details>
+          <summary>Windows x64版</summary>
+          <p class="checksum-filename">MG-Tournament-Director-0.1.0-win-x64.exe</p>
+          <div class="checksum-value">
+            <code id="checksum-win-x64">a1a367b1ff55d48eb6658cf5d914307c1673976773411cb7f4e16a75ca263c5a</code>
+            <button type="button" data-copy-checksum="checksum-win-x64" aria-label="Windows x64版のSHA-256をコピー" hidden>コピー</button>
+          </div>
+          <p class="checksum-copy-status" role="status"></p>
+        </details>
+        <details>
+          <summary>Mac Appleシリコン版</summary>
+          <p class="checksum-filename">MG-Tournament-Director-0.1.0-mac-arm64.dmg</p>
+          <div class="checksum-value">
+            <code id="checksum-mac-arm64">870a0a02d6f57f073f7445fbe868fe2fe5aee1bac5386dcb122027757af2f8aa</code>
+            <button type="button" data-copy-checksum="checksum-mac-arm64" aria-label="Mac Appleシリコン版のSHA-256をコピー" hidden>コピー</button>
+          </div>
+          <p class="checksum-copy-status" role="status"></p>
+        </details>
+        <details>
+          <summary>Mac Intel版</summary>
+          <p class="checksum-filename">MG-Tournament-Director-0.1.0-mac-x64.dmg</p>
+          <div class="checksum-value">
+            <code id="checksum-mac-x64">e47ec498cfcfea7943c5eb95432d4211f77c386f7209b0cb0da6e4dc21cbe0ab</code>
+            <button type="button" data-copy-checksum="checksum-mac-x64" aria-label="Mac Intel版のSHA-256をコピー" hidden>コピー</button>
+          </div>
+          <p class="checksum-copy-status" role="status"></p>
+        </details>
+      </div>
+      <p>以下は「ダウンロード」フォルダに保存した場合の例です。保存先やファイル名が違う場合は、コマンドのパスを書き換えてください。</p>
       <div class="install-grid checksum-grid">
         <article>
           <h3>Windows</h3>
@@ -107,7 +138,7 @@
           <pre><code>shasum -a 256 "$HOME/Downloads/MG-Tournament-Director-0.1.0-mac-x64.dmg"</code></pre>
         </article>
       </div>
-      <p class="detail-note"><a href="https://github.com/Clarte-rod/mg-tournament-director/releases/tag/v0.1.0-test.20261216">リリース情報</a>の「SHA-256」欄で同じファイル名の値を探し、64桁すべてを比べます。英字の大文字・小文字は区別しません。一致しない場合はファイルを開かず、選んだ版と保存先を確認してから、このページのリンクでダウンロードし直してください。</p>
+      <p class="detail-note">値が一致しない場合はファイルを開かず、選んだ版と保存先を確認してから、このページのリンクでダウンロードし直してください。</p>
     </section>
 
     <section class="download-section first-launch" aria-labelledby="first-launch">

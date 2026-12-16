@@ -150,6 +150,16 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
 .install-grid h3 { font-size: 1.15rem; }
 .install-grid p { color: var(--muted); }
 .checksum-link { margin-top: 12px; }
+.checksum-values { display: grid; gap: 8px; margin-block: 14px 18px; }
+.checksum-values details { padding: 10px 15px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.checksum-values summary { color: var(--ink); font-weight: 700; cursor: pointer; }
+.checksum-filename { margin-top: 7px; color: var(--muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+.checksum-value { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.checksum-value code { min-width: 0; padding: 7px 9px; border-radius: 6px; background: var(--paper); overflow-wrap: anywhere; }
+.checksum-value button { min-height: 36px; padding: 5px 10px; border: 1px solid #c3d7f6; border-radius: 7px; background: #eaf2ff; color: var(--accent); font-size: 0.87rem; cursor: pointer; }
+.checksum-value button:hover { background: #dbeaff; }
+.checksum-copy-status { color: var(--muted); font-size: 0.84rem; }
+.checksum-copy-status:not(:empty) { margin-top: 5px; }
 .checksum-grid { margin: 14px 0 17px; }
 .checksum-grid article { min-width: 0; }
 .checksum-grid p { margin-top: 7px; }
