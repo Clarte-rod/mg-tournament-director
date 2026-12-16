@@ -1,0 +1,11 @@
+﻿種別,時間（分）,SB,BB,Ante,メモ,メモ表示フラグ
+Level,15,100,200,0,アンティなし,false
+Level,15,200,400,400,,false
+Level,15,300,600,600,,false
+Break,10,,,,レイトレジスト終了前の休憩,true
+Level,15,400,800,800,,false
+Level,15,600,1200,1200,,false
+Level,15,1000,2000,2000,,false
+Break,5,,,,チップ整理,true
+Level,15,1500,3000,3000,,false
+Level,15,2000,4000,4000,,false

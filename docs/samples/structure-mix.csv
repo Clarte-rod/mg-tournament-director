@@ -1,0 +1,6 @@
+﻿種別,時間（分）,Limits Small Bet,Limits Big Bet,NL/PL SB,NL/PL BB,NL Ante,PL Ante,FL SB,FL BB,FL Ante,Stud Ante,Stud Bring-in,Stud Completion,メモ,メモ表示フラグ
+Level,15,,,100,200,200,,,,,,,,NLH,true
+Level,15,,,200,400,,0,,,,,,,PLO,true
+Break,10,,,,,,,,,,,,,休憩,true
+Level,15,400,800,,,,,200,400,0,,,,Fixed Limit Hold’em,true
+Level,15,600,1200,,,,,,,,100,200,600,Stud,true

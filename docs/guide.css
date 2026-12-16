@@ -250,3 +250,33 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
   .masthead-inner:has(.nav-download) .brand { font-size: 0.83rem; }
   .masthead nav a.nav-download { padding-inline: 8px; font-size: 0.82rem; }
 }
+
+/* Related guides and practice downloads */
+.start-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.start-grid .start-path { margin-bottom: 0; }
+.start-grid + .quick-grid { margin-top: 12px; }
+.start-grid .sample-path { background: #eff9f8; border-color: #c1dfdd; }
+.start-grid .sample-path:hover { border-color: #367d77; }
+.edition-link-hint { margin: 5px 0 14px; color: var(--muted); }
+.edition-feature-name { width: fit-content; font-weight: 700; }
+.edition-feature-name span { white-space: nowrap; }
+.edition-feature:hover, .edition-feature:focus-within { background: #eef5ff; }
+.samples-page .download-hero h1 { font-size: clamp(1.7rem, 7vw, 3.55rem); }
+.samples-page .download-hero h1 span { display: inline-block; }
+.sample-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-block: 24px; }
+.sample-grid .platform-card h2 { margin-bottom: 0; font-size: 1.18rem; }
+.sample-grid .platform-card > a:last-child { width: fit-content; font-size: 0.91rem; }
+.sample-format { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.sample-format span { padding: 2px 7px; border-radius: 5px; background: #e6f4f2; color: #185d54; font-size: 0.8rem; font-weight: 650; }
+.sample-guide { max-width: 900px; margin-inline: auto; }
+.sample-guide h3:not(:first-child) { margin-top: 22px; }
+.sample-guide :is(ul, ol) { padding-inline-start: 1.5em; }
+.sample-code { overflow: auto; padding: 13px 15px; border-radius: 8px; background: #101e39; color: #f4f8ff; }
+.sample-code pre { margin: 0; font-size: 0.87rem; }
+.sample-callout { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 22px; margin-top: 32px; padding: clamp(16px, 3vw, 27px); border: 1px solid #c1dfdd; border-radius: 14px; background: #eff9f8; }
+.sample-callout h2 { font-size: 1.28rem; }
+.sample-callout p { margin: 4px 0 0; }
+.sample-callout .download-action { margin-top: 0; }
+@media (max-width: 680px) {
+  .start-grid, .sample-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -36,7 +36,7 @@
             <button type="button" data-query="ブラインド">ブラインド</button>
             <button type="button" data-query="受付">受付</button>
             <button type="button" data-query="別モニター">別モニター</button>
-            <button type="button" data-query="保存">保存</button>
+            <button type="button" data-query="テンプレート">テンプレート</button>
           </div>
         </div>
       </div>
@@ -50,10 +50,16 @@
   <main id="main" class="wrap">
     <section id="quick-start" aria-labelledby="instructions">
       <h2 id="instructions">まずはここから</h2>
-      <a class="start-path" href="getting-started.html">
-        <span><strong>はじめての大会運営</strong><span>EX TRIALで練習し、大会準備・受付・会場表示・終了を順に確認する</span></span>
-        <span class="quick-arrow" aria-hidden="true">→</span>
-      </a>
+      <div class="start-grid">
+        <a class="start-path" href="getting-started.html">
+          <span><strong>はじめての大会運営</strong><span>EX TRIALで練習し、大会準備・受付・会場表示・終了を順に確認する</span></span>
+          <span class="quick-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="start-path sample-path" href="samples.html">
+          <span><strong>練習用データ・CSVテンプレート</strong><span>設定済みのNLH大会と、休憩入りの進行表をダウンロード</span></span>
+          <span class="quick-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
       <div class="quick-grid">
         <a id="create" href="tournament-setup.html"><strong>大会を作る</strong><span>モードを選んで、新しい大会を準備する</span><span class="quick-arrow" aria-hidden="true">→</span></a>
         <a id="timer" href="timer.html"><strong>タイマーを動かす</strong><span>開始・一時停止とレベル移動</span><span class="quick-arrow" aria-hidden="true">→</span></a>
@@ -108,7 +114,9 @@
         <section class="topic-group" aria-labelledby="files">
           <h3 id="files">保存・引き継ぎ</h3>
           <ul>
-            <li data-keywords="ホーム 一覧 絞り込み NLH MIX 簡易モード シート管理モード グループ フォルダー Plus 保存 復元"><a href="files.html#home">保存した大会を探す・開き直す</a><p>モードやゲーム形式で絞り込み、保存済みの大会を開く。</p></li>
+            <li data-keywords="ホーム 一覧 絞り込み NLH MIX 簡易モード シート管理モード 保存 復元"><a href="files.html#home">保存した大会を探す・開き直す</a><p>モードやゲーム形式で絞り込み、保存済みの大会を開く。</p></li>
+            <li data-keywords="ホーム 大会 グループ フォルダー Plus 整理 未分類"><a href="files.html#groups">大会をグループに整理する</a><p>定例会やシーズンごとに大会をまとめる。</p></li>
+            <li data-keywords="サンプル 練習 お試し ダウンロード mgpack Structure CSV NLH MIX 雛形 ひな形 テンプレート"><a href="samples.html">練習用データ・CSVテンプレートをダウンロード</a><p>設定済みの簡易大会と、休憩・メモを含むストラクチャーのひな形。</p></li>
             <li data-keywords="保存 復元 ロード 再開 バックアップ mgpack インポート エクスポート 大会データ 移行"><a href="files.html#transfer">大会ファイルを別のPCへ持ち運ぶ</a><p>.mgpackを書き出し、移行先のホームから読み込む。</p></li>
             <li data-keywords="CSV 読み込み 取り込み インポート エクスポート Structure Prize テンプレート"><a href="files.html#csv">ストラクチャー・プライズをCSVで移す</a><p>進行表やPrize割合を、CSVで別の大会へ受け渡す。</p></li>
             <li data-keywords="リセット 初期化 削除 簡易モードへ変換 大会データ"><a href="files.html#reset">大会をリセット・変換・削除する</a><p>消える内容を確認し、必要な場合は先に大会をエクスポートする。</p></li>
