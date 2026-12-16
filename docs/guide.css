@@ -87,10 +87,6 @@ h2 { margin-bottom: 16px; font-size: clamp(1.36rem, 2.4vw, 1.78rem); font-weight
 body.searching #quick-start { display: none; }
 body.searching #topics { margin-top: 25px; }
 
-#instructions { max-width: 960px; margin-inline: auto; }
-#instructions article { margin-bottom: 18px; padding: clamp(16px, 3.6vw, 34px); border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
-article h3 { font-size: 1.42rem; letter-spacing: -0.025em; }
-article h4 { margin-top: 23px; font-size: 1.07rem; }
 article ol { padding-inline-start: 1.45em; }
 article li { padding-inline-start: 0.25em; margin-block: 7px; }
 article li::marker { color: var(--accent); font-weight: 750; }
@@ -98,8 +94,8 @@ figure { margin: 18px 0 0; }
 figure a { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
 figure a:hover { border-color: #8db4ef; }
 figure img { display: block; width: 100%; height: auto; background: #edf2f9; }
-#instructions figure img { aspect-ratio: 1424 / 835; }
 figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
+.home-screenshot img { aspect-ratio: 4 / 1; object-fit: cover; object-position: top; }
 .related-link { margin-top: 18px; font-weight: 650; }
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-block: 38px 30px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.86rem; }
 
@@ -107,7 +103,6 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
 .detail-header h1 { font-size: clamp(2.1rem, 5vw, 3.55rem); }
 .detail-header p { max-width: 46em; margin-top: 13px; color: var(--muted); font-size: 1.04rem; }
 .detail-cover { grid-area: cover; margin: 0; }
-.detail-cover img { aspect-ratio: 16 / 9; }
 .detail-layout { display: grid; grid-template: "toc cover" "toc content" / minmax(200px, 225px) minmax(0, 1fr); gap: 20px clamp(18px, 3vw, 36px); align-items: start; margin-top: 26px; }
 .detail-toc { grid-area: toc; position: sticky; top: 18px; padding: 17px 19px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); }
 .detail-toc h2 { margin-bottom: 9px; font-size: 0.96rem; }

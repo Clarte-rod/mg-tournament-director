@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="大会名と運用モードを決めて、ブラインドや休憩を設定します。初めて使うときは、簡易モードで大会を一つ作ると、受付からタイマーまでの流れを確認できます。">
+  <title>大会を作る | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">大会を作る</span>
+    </nav>
+    <header class="detail-header">
+      <h1>大会を作る</h1>
+      <p>大会名と運用モードを決めて、ブラインドや休憩を設定します。初めて使うときは、簡易モードで大会を一つ作ると、受付からタイマーまでの流れを確認できます。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/create.png"><img src="images/create.png" width="1424" height="835" alt="新規Tournamentの作成フォーム。大会名、運用モード、ゲーム形式、初期スタックの入力欄"></a>
+        <figcaption>簡易モードで大会を作成する例。画像を開くと細部を確認できます。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#start">新規大会の画面を開く</a></li>
+          <li><a href="#mode">運用モードとゲーム形式を選ぶ</a></li>
+          <li><a href="#structure">ブラインドと休憩を設定する</a></li>
+          <li><a href="#resume">保存した大会を開き直す</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="start">
+          <h2>新規大会の画面を開く</h2>
+          <ol>
+            <li>ホーム画面の「新規Tournament」を押します。</li>
+            <li>「Tournament名」に当日の大会名を入力します。サブタイトルは任意です。</li>
+            <li>「運用モード」と「ゲーム形式」を選び、「1 Entryあたりの初期スタック」に、参加者1人へ最初に渡す点数を入力します。</li>
+            <li>内容を確認し、「Tournamentを作成」を押します。</li>
+          </ol>
+          <figure class="home-screenshot"><a href="images/create-home.png"><img src="images/create-home.png" width="1440" height="900" alt="ホームの保存済み大会一覧と新規Tournamentボタン" loading="lazy"></a><figcaption>ホームの大会一覧から「新規Tournament」を開きます。</figcaption></figure>
+        </section>
+
+        <section id="mode">
+          <h2>運用モードとゲーム形式を選ぶ</h2>
+          <dl class="screen-key">
+            <div><dt>簡易モード</dt><dd>エントリーやBustを人数ボタンで記録します。座席が決まっているホームゲームや、卓割りを別途管理する大会に向いています。</dd></div>
+            <div><dt>シート管理モード</dt><dd>卓・Seat・Waitingを管理し、受付時に着席先も記録します。新規大会の作成にはEXが必要です。ホームのEX TRIALで操作を練習できます。</dd></div>
+            <div><dt>NLH・MIX</dt><dd>ノーリミットホールデムの大会は「NLH」、進行中に種目を切り替える大会は「MIX」を選びます。</dd></div>
+          </dl>
+        </section>
+
+        <section id="structure">
+          <h2>ブラインドと休憩を設定する</h2>
+          <ol>
+            <li>作成後のスタッフ画面で「構成・プライズ」→「ストラクチャー」を開きます。</li>
+            <li>「通常Levelを追加」で、予定時間・SB・BB・Anteを設定します。休憩は「Breakを追加」で作り、必要に応じて「上へ」「下へ」で進行順を調整します。</li>
+            <li>受付の締切を設ける場合は、「レイトレジスト締切Level / Break」で、受付を終了するレベルまたは休憩を選びます。</li>
+            <li>「Structureを確定」を押します。タイマーの開始には通常Levelが1つ以上必要です。</li>
+          </ol>
+          <figure><a href="images/create-structure.png"><img src="images/create-structure.png" width="1440" height="900" alt="構成・プライズのストラクチャー画面。通常LevelとBreakの追加、レイトレジスト締切の選択" loading="lazy"></a><figcaption>EX TRIALの設定例。レベルと休憩が上から進行順に並びます。</figcaption></figure>
+        </section>
+
+        <section id="resume">
+          <h2>保存した大会を開き直す</h2>
+          <p>大会の運営状態や確定済みの設定は自動保存されます。スタッフ画面の「一覧へ戻る」でホームに戻り、大会の行の「開く」を押すと再開できます。</p>
+          <p>別のPCに大会を持っていく場合は、「大会設定」→「大会データ」から大会ファイルを書き出します。移行先ではホームの「ファイルを読み込む」から開きます。</p>
+          <p class="related-link"><a href="timer.html">作成した大会のタイマーを動かす →</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>
