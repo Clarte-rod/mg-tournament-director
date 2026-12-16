@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MG Tournament Directorの練習用NLH大会と、休憩やメモを含むNLH・MIXストラクチャーCSVを配布します。">
+  <title>練習用データ・CSVテンプレート | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="サイト内の移動">
+        <a href="index.html#topics">使い方ガイド</a>
+        <a class="nav-editions" href="editions.html">エディション比較</a>
+        <a class="nav-download" href="download.html">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap samples-page">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">練習用データ・CSVテンプレート</span>
+    </nav>
+    <header class="download-hero">
+      <h1><span>練習用データ・</span><wbr><span>CSVテンプレート</span></h1>
+      <p>設定済みの大会を開いて操作を練習したり、休憩入りの進行表を編集して使ったりできます。</p>
+    </header>
+
+    <div class="sample-grid" aria-label="配布ファイル">
+      <article class="platform-card">
+        <p class="sample-format">.mgpack <span>Freeから</span></p>
+        <h2>練習用NLHホームゲーム</h2>
+        <p>簡易モード・参加12人。タイマー、人数、スタック、3位までのプライズを確認できます。</p>
+        <a class="download-action" href="samples/practice-nlh.mgpack" download>練習用大会をダウンロード <span aria-hidden="true">↓</span></a>
+        <a href="#practice">読み込みと練習の手順</a>
+      </article>
+      <article class="platform-card">
+        <p class="sample-format">.csv <span>取込はPlus以上</span></p>
+        <h2>NLHストラクチャー</h2>
+        <p>8レベル・休憩2回。アンティなしの開始行、アンティ付きの行、タイマーに出すメモの例が入っています。</p>
+        <a class="download-action" href="samples/structure-nlh.csv" download>NLH CSVをダウンロード <span aria-hidden="true">↓</span></a>
+        <a href="#structure-csv">CSVの取り込みと書き方</a>
+      </article>
+      <article class="platform-card">
+        <p class="sample-format">.csv <span>取込はPlus以上</span></p>
+        <h2>MIXストラクチャー</h2>
+        <p>NLH・PLO・Fixed Limit Hold’em・Studの4レベルと休憩1回。種目ごとに数値列を使い分ける例です。</p>
+        <a class="download-action" href="samples/structure-mix.csv" download>MIX CSVをダウンロード <span aria-hidden="true">↓</span></a>
+        <a href="#mix">MIXの列の使い分け</a>
+      </article>
+    </div>
+
+    <div class="sample-guide detail-content">
+      <section id="practice">
+        <h2>練習用の大会を開く</h2>
+        <ol>
+          <li>上の「練習用大会をダウンロード」で <code>practice-nlh.mgpack</code> を保存します。</li>
+          <li>アプリのホームで「ファイルを読み込む」を押してファイルを選び、読み込んだ大会を「開く」で表示します。</li>
+          <li>同じファイルを読み込むときは、練習結果を残すなら「コピーして登録」を選びます。最初の状態からやり直すなら、対象の大会名を確認して「上書きして登録」を選びます。</li>
+        </ol>
+        <figure>
+          <a href="images/guide-practice-tournament.png"><img src="images/guide-practice-tournament.png" width="1440" height="900" alt="練習用NLH大会のスタッフ画面。レベル1のタイマーと12人の参加者、人数の調整ボタン" loading="lazy"></a>
+          <figcaption>読み込み直後のスタッフ画面。レベル1から、12人が参加している状態で練習できます。</figcaption>
+        </figure>
+        <h3>まず試せる操作</h3>
+        <ul>
+          <li><a href="timer.html#start">タイマーを開始・一時停止</a>し、<a href="timer.html#levels">レベル移動</a>で最初の休憩に進む。受付締切は最初の休憩の終了に設定済みです。</li>
+          <li><a href="entry.html#simple">簡易モードでエントリーを追加</a>し、<a href="operations.html#bust-add-on">BustやAdd-onを記録</a>する。</li>
+          <li><a href="participant-display.html#screen">参加者向け表示</a>を開き、タイマーや3位までのプライズを確認する。</li>
+        </ul>
+        <p class="detail-note">このファイルは架空データ入りの簡易大会です。卓・座席・Waitingを練習するときは、ホームに同梱されている <a href="getting-started.html#try">EX TRIAL</a> を開きます。</p>
+      </section>
+
+      <section id="structure-csv">
+        <h2>ストラクチャーCSVを取り込む</h2>
+        <ol>
+          <li>大会のゲーム形式と同じCSVを選びます。NLH大会にはNLH、MIX大会にはMIXを使います。</li>
+          <li>「構成・プライズ」→「CSV・エクスポート」→「Structure CSV」の「CSVを取り込む」でファイルを選びます。</li>
+          <li>プレビューで取り込まれる行数と、エラーがある場合はその内容を確認し、「CSV取込を確定」を押します。確定後は「ストラクチャー」タブでレベル・休憩の順番や時間を確認します。</li>
+        </ol>
+        <figure>
+          <a href="images/guide-structure-csv-preview.png"><img src="images/guide-structure-csv-preview.png" width="1440" height="900" alt="NLH CSVの取込内容の確認画面。ファイル名と正常行10件、CSV取込を確定ボタン" loading="lazy"></a>
+          <figcaption>NLHサンプルでは、レベル8行と休憩2行が正常行として表示されます。</figcaption>
+        </figure>
+        <p class="detail-note">確定すると現在のストラクチャーが入れ替わります。開始後に確定するとタイマーが初期化され、大会は開始前に戻ります。練習用か新規の大会で試すと、既存の進行表を保てます。</p>
+
+        <h3>NLHの列と記入例</h3>
+        <p>1行目の見出しを残し、その下に進行順で並べます。時間やチップ数は整数で入力し、チップ数に桁区切りのカンマを入れず、カンマ区切りのCSV UTF-8で保存します。</p>
+        <div class="sample-code" role="region" tabindex="0" aria-label="NLH CSVの記入例"><pre><code>種別,時間（分）,SB,BB,Ante,メモ,メモ表示フラグ
+Level,15,100,200,0,アンティなし,false
+Break,10,,,,レイトレジスト終了前の休憩,true
+Level,15,400,800,800,,false</code></pre></div>
+        <dl class="screen-key">
+          <div><dt>種別・時間（分）</dt><dd><code>Level</code> はブラインドのある行、<code>Break</code> は休憩。時間はどちらも1分以上です。</dd></div>
+          <div><dt>SB・BB・Ante</dt><dd><code>Level</code> ではSB・BBを入力し、アンティなしは <code>0</code>。<code>Break</code> では3列とも空欄にします。</dd></div>
+          <div><dt>メモ・メモ表示フラグ</dt><dd><code>true</code> で参加者向けタイマーにメモを表示し、<code>false</code> で表示しません。メモにカンマが入る場合は、メモ全体を半角の二重引用符で囲みます。</dd></div>
+        </dl>
+        <p>レベル番号と休憩番号はアプリがそれぞれ付けます。CSVには受付締切の設定がないため、取り込んだ後に <a href="structure.html#late-registration">レイトレジスト締切</a> を確認してください。</p>
+
+        <h3 id="mix">MIXの列の使い分け</h3>
+        <p>MIXでは、NL/PLのブラインド、FLのブラインドとLimits、Studのアンティ・Bring-in・Completionなどに専用列があります。各レベルで使う列に数値を入れ、使わない列は空欄にします。例えばPLOでアンティなしを示すには <code>PL Ante</code> に <code>0</code> を入れ、<code>NL Ante</code> は空欄にします。休憩では数値列をすべて空欄にします（時間は必須）。</p>
+        <p>サンプルの種目名は「メモ」で表示しています。各レベルに表示したい種目名に書き換えられます。</p>
+        <p class="related-link"><a href="files.html#csv">CSV入出力ガイドへ →</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>

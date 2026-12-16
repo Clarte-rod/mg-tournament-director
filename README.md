@@ -9,3 +9,5 @@ MG Tournament Directorは、ポーカートーナメントの準備と当日の�
 ## ガイドを更新する
 
 公開ファイルは `docs/` にあります。手元で確認するには `docs/index.html` をブラウザーで開いてください。GitHub Pagesは `main` の `/docs` を公開します。
+
+練習用ファイルは `docs/samples/`、手順とCSVの列説明は `docs/samples.html` にあります。NLH・MIXのCSVを更新するときは、アプリの取込プレビューで正常行数を確認してください。大会ファイルの更新には、架空のデータを使った簡易モードの大会を「大会データ」から書き出します。

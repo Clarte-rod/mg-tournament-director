@@ -36,6 +36,7 @@
         <h2>このページの目次</h2>
         <ul>
           <li><a href="#home">保存した大会を探す・開き直す</a></li>
+          <li><a href="#groups">大会をグループに整理する</a></li>
           <li><a href="#transfer">大会を別のPCへ持ち運ぶ（.mgpack）</a></li>
           <li><a href="#csv">ストラクチャーやPrize割合をCSVで受け渡す</a></li>
           <li><a href="#reset">リセット・変換・削除を使い分ける</a></li>
@@ -45,11 +46,24 @@
         <section id="home">
           <h2>保存した大会を探す・開き直す</h2>
           <p>運営状態や確定済みの設定は自動保存されます。「一覧へ戻る」でホームに戻り、該当大会の「開く」を押します。見つからないときは、簡易モード・シート管理モードやNLH・MIXの絞り込みを確認します。「絞り込みを解除」ですべての大会を表示できます。</p>
-          <p>Plus以上では大会をグループ分けできます。定例会やシーズンごとにまとめると、目的の大会を探しやすくなります。</p>
           <p>入力中の変更は、画面の「確定」や「更新」を押して反映します。閉じる前に未確定変更のダイアログが出たときは、必要に応じて編集画面へ戻ります。</p>
           <figure class="home-screenshot">
             <a href="images/create-home.png"><img src="images/create-home.png" width="1440" height="900" alt="ホームに並ぶ絞り込みボタン、大会のタグ、開くボタン" loading="lazy"></a>
             <figcaption>モードやゲーム形式のタグで、ホームの一覧を絞り込めます。</figcaption>
+          </figure>
+        </section>
+
+        <section id="groups">
+          <h2>大会をグループに整理する</h2>
+          <p>Plus以上では、保存済みの大会を定例会やシーズンごとにまとめられます。</p>
+          <ol>
+            <li>ホームの「グループを作成」を押し、名前を付けて保存します。</li>
+            <li>大会を移動先のグループへドラッグするか、大会のチェック欄を選択し、「選択したTournamentを移動」から移動先を選びます。</li>
+            <li>グループ名の横にある開閉ボタンで大会一覧を折りたためます。グループを削除すると、所属していた大会は「未分類」へ戻ります。</li>
+          </ol>
+          <figure>
+            <a href="images/guide-tournament-groups.png"><img src="images/guide-tournament-groups.png" width="1440" height="900" alt="保存済み大会一覧に未分類と定例ホームゲームのグループが並び、定例ホームゲームに練習用NLH大会が入っている" loading="lazy"></a>
+            <figcaption>練習用の大会を「定例ホームゲーム」に移した例。グループはホームの一覧で開閉できます。</figcaption>
           </figure>
         </section>
 
@@ -61,6 +75,11 @@
             <li>同じ大会がある場合は、上書きするかコピーとして登録するかを選びます。既存大会も保存しておきたい場合は、コピーで進めます。</li>
             <li>取り込み後は大会名、進行状況、素材、表示を確認します。シート管理モードの通常大会を開くには移行先もEXが必要です。</li>
           </ol>
+          <p><a href="samples.html#practice">練習用の大会ファイルで読み込みを試す →</a></p>
+          <figure>
+            <a href="images/guide-practice-home.png"><img src="images/guide-practice-home.png" width="1440" height="900" alt="ホームのファイルを読み込むボタンと、読み込み後に一覧に追加された練習用NLHホームゲーム" loading="lazy"></a>
+            <figcaption>読み込んだ大会がホームに追加されます。「開く」でスタッフ画面へ進みます。</figcaption>
+          </figure>
           <p>持出し用ファイルには、確定済みの大会データと大会で使う対応素材が入ります。印刷先とテスト印刷の状態、チケットログは持ち越されないため、移行先で印刷設定を確認します。</p>
         </section>
 
@@ -72,6 +91,7 @@
             <li>取込プレビューで件数と内容を確認します。エラーがあれば修正・再検証するか、対象の行を除外してから「CSV取込を確定」を押します。</li>
           </ol>
           <p>ストラクチャーCSVはPlus以上、Prize割合テンプレートの取り込みはEXです。CSVは設定の受け渡しに使い、人数・座席・タイマーを含む大会全体の移行には <a href="#transfer">.mgpack</a> を使います。</p>
+          <p><a href="samples.html#structure-csv">NLH・MIXのCSVテンプレートと列の書き方を見る →</a></p>
           <p class="detail-note">進行中にストラクチャーCSVを確定すると、レベルや休憩を全置換し、タイマーの進行を破棄して開始前に戻ります。</p>
           <figure>
             <a href="images/guide-csv.png"><img src="images/guide-csv.png" width="1440" height="900" alt="CSV入出力画面。Structure CSVとPrize割合テンプレートCSVの取込・出力" loading="lazy"></a>
