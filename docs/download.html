@@ -62,6 +62,7 @@
           <li><strong>Mac</strong>は画面左上のAppleメニューから「このMacについて」を開きます。「チップ」にAppleのチップ名が出ていればAppleシリコン版、「プロセッサ」がIntelならIntel版を選びます。 <a href="https://support.apple.com/ja-jp/116943">Appleの確認手順</a></li>
         </ul>
       </div>
+      <p class="checksum-link"><a href="#sha256">ダウンロードしたファイルのSHA-256を照合する（任意）</a></p>
     </section>
 
     <section class="download-section" aria-labelledby="install">
@@ -86,6 +87,27 @@
           <p>開発元を確認できない旨の警告が出た場合は、入手先とハッシュを確認したうえで、<a href="https://support.apple.com/ja-jp/102445">Appleの「Macでアプリを安全に開く」</a>を参照してください。</p>
         </article>
       </div>
+    </section>
+
+    <section class="download-section" aria-labelledby="sha256">
+      <h2 id="sha256">SHA-256でファイルを照合する（任意）</h2>
+      <p>ファイルを開く前に、ダウンロードした中身が配布されたものと同じか確認できます。以下は「ダウンロード」フォルダに保存した場合の例です。保存先やファイル名が違う場合は、コマンドのパスを書き換えてください。</p>
+      <div class="install-grid checksum-grid">
+        <article>
+          <h3>Windows</h3>
+          <p>スタートメニューで「PowerShell」を開き、次を実行します。表示された64桁の値を使います。</p>
+          <pre><code>(Get-FileHash -Algorithm SHA256 -LiteralPath "$env:USERPROFILE\Downloads\MG-Tournament-Director-0.1.0-win-x64.exe").Hash</code></pre>
+        </article>
+        <article>
+          <h3>Mac</h3>
+          <p>「ターミナル」を開き、ダウンロードした版のコマンドを実行します。出力の先頭にある64桁の値を使います。</p>
+          <p><strong>Appleシリコン版</strong></p>
+          <pre><code>shasum -a 256 "$HOME/Downloads/MG-Tournament-Director-0.1.0-mac-arm64.dmg"</code></pre>
+          <p><strong>Intel版</strong></p>
+          <pre><code>shasum -a 256 "$HOME/Downloads/MG-Tournament-Director-0.1.0-mac-x64.dmg"</code></pre>
+        </article>
+      </div>
+      <p class="detail-note"><a href="https://github.com/Clarte-rod/mg-tournament-director/releases/tag/v0.1.0-test.20261216#sha-256">リリースのSHA-256一覧</a>で同じファイル名の値を探し、64桁すべてを比べます。英字の大文字・小文字は区別しません。一致しない場合はファイルを開かず、選んだ版と保存先を確認してから、このページのリンクでダウンロードし直してください。</p>
     </section>
 
     <section class="download-section first-launch" aria-labelledby="first-launch">
