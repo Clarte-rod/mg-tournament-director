@@ -8,6 +8,7 @@
   <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
   <link rel="stylesheet" href="guide.css">
   <script src="checksum-copy.js" defer></script>
+  <script src="checksum-verify.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">本文へ移動</a>
@@ -63,7 +64,7 @@
           <li><strong>Mac</strong>は画面左上のAppleメニューから「このMacについて」を開きます。「チップ」にAppleのチップ名が出ていればAppleシリコン版、「プロセッサ」がIntelならIntel版を選びます。 <a href="https://support.apple.com/ja-jp/116943">Appleの確認手順</a></li>
         </ul>
       </div>
-      <p class="checksum-link"><a href="#sha256">SHA-256の値と照合手順を見る（任意）</a></p>
+      <p class="checksum-link"><a href="#sha256">ダウンロードしたファイルを照合する（任意）</a></p>
     </section>
 
     <section class="download-section" aria-labelledby="install">
@@ -92,9 +93,17 @@
 
     <section class="download-section" aria-labelledby="sha256">
       <h2 id="sha256">SHA-256でファイルを照合する（任意）</h2>
+      <div class="checksum-check" id="checksum-check" hidden>
+        <h3>ファイルを選んで照合する</h3>
+        <p id="checksum-file-help">ダウンロードしたインストーラーを選ぶと、配布中の3種類と照合します。ファイルはこのブラウザー内で処理します。</p>
+        <label class="sr-only" for="checksum-file">照合するインストーラー</label>
+        <input class="checksum-file-picker" id="checksum-file" type="file" aria-describedby="checksum-file-help">
+        <p class="checksum-file-result" id="checksum-file-result" role="status"></p>
+      </div>
+      <h3>手動で照合する</h3>
       <p>ダウンロードした版の欄を開き、コマンドで表示された値と64文字すべてを比べます。英字の大文字・小文字は区別しません。</p>
       <div class="checksum-values">
-        <details>
+        <details data-checksum-size="128301770">
           <summary>Windows x64版</summary>
           <p class="checksum-filename">MG-Tournament-Director-0.1.0-win-x64.exe</p>
           <div class="checksum-value">
@@ -103,7 +112,7 @@
           </div>
           <p class="checksum-copy-status" role="status"></p>
         </details>
-        <details>
+        <details data-checksum-size="149113666">
           <summary>Mac Appleシリコン版</summary>
           <p class="checksum-filename">MG-Tournament-Director-0.1.0-mac-arm64.dmg</p>
           <div class="checksum-value">
@@ -112,7 +121,7 @@
           </div>
           <p class="checksum-copy-status" role="status"></p>
         </details>
-        <details>
+        <details data-checksum-size="152934531">
           <summary>Mac Intel版</summary>
           <p class="checksum-filename">MG-Tournament-Director-0.1.0-mac-x64.dmg</p>
           <div class="checksum-value">
