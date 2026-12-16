@@ -1,6 +1,7 @@
 const checksumChecker = document.getElementById('checksum-check');
 const checksumFile = document.getElementById('checksum-file');
 const checksumResult = document.getElementById('checksum-file-result');
+const checksumDropZone = document.getElementById('checksum-drop-zone');
 
 if (globalThis.crypto?.subtle && typeof globalThis.File?.prototype.arrayBuffer === 'function') {
   const downloads = Array.from(document.querySelectorAll('[data-checksum-size]'), entry => ({
@@ -14,16 +15,13 @@ if (globalThis.crypto?.subtle && typeof globalThis.File?.prototype.arrayBuffer =
     checksumResult.textContent = message;
   }
 
-  checksumChecker.hidden = false;
-  checksumFile.addEventListener('change', async () => {
-    const file = checksumFile.files[0];
-    if (!file) return;
+  async function verifyChecksum(file) {
+    if (!file || checksumFile.disabled) return;
 
     // Web Crypto reads the entire file at once. Only read files that have a published size.
     const candidates = downloads.filter(download => download.size === file.size);
     if (candidates.length === 0) {
       showChecksumResult('mismatch', '一致しません。選んだファイルのサイズが、このページの配布ファイルと異なります。');
-      checksumFile.value = '';
       return;
     }
 
@@ -42,8 +40,44 @@ if (globalThis.crypto?.subtle && typeof globalThis.File?.prototype.arrayBuffer =
     } catch {
       showChecksumResult('error', 'ファイルを読み取れませんでした。もう一度選ぶか、下の手順で手動照合してください。');
     } finally {
-      checksumFile.value = '';
       checksumFile.disabled = false;
     }
+  }
+
+  function isFileDrag(event) {
+    return Array.from(event.dataTransfer?.types ?? []).includes('Files');
+  }
+
+  checksumChecker.hidden = false;
+  checksumFile.addEventListener('change', () => {
+    const file = checksumFile.files[0];
+    checksumFile.value = '';
+    void verifyChecksum(file);
+  });
+
+  checksumDropZone?.addEventListener('dragover', event => {
+    if (!isFileDrag(event)) return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect = checksumFile.disabled ? 'none' : 'copy';
+    checksumDropZone.classList.toggle('is-drag-over', !checksumFile.disabled);
+  });
+
+  checksumDropZone?.addEventListener('dragleave', event => {
+    if (!(event.relatedTarget instanceof Node && checksumDropZone.contains(event.relatedTarget))) {
+      checksumDropZone.classList.remove('is-drag-over');
+    }
+  });
+
+  checksumDropZone?.addEventListener('drop', event => {
+    const files = event.dataTransfer?.files;
+    if (!files?.length && !isFileDrag(event)) return;
+    event.preventDefault();
+    checksumDropZone.classList.remove('is-drag-over');
+    if (checksumFile.disabled) return;
+    if (files?.length !== 1) {
+      showChecksumResult('error', 'インストーラーを1つずつドロップしてください。');
+      return;
+    }
+    void verifyChecksum(files[0]);
   });
 }
