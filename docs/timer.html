@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="スタッフ画面から開始・一時停止を操作します。進行が前後したときは、レベルの移動と残り時間の補正を使い分けられます。">
+  <title>タイマーを動かす | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">タイマーを動かす</span>
+    </nav>
+    <header class="detail-header">
+      <h1>タイマーを動かす</h1>
+      <p>スタッフ画面から開始・一時停止を操作します。進行が前後したときは、レベルの移動と残り時間の補正を使い分けられます。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/timer.png"><img src="images/timer.png" width="1424" height="835" alt="スタッフ画面のタイマー。残り時間、ブラインド、一時停止、時間調整、レベル移動の各ボタン"></a>
+        <figcaption>EX TRIALで「Timer操作を表示」を開いた例。操作はヘッダーに並びます。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#start">開始・一時停止・再開</a></li>
+          <li><a href="#adjust">残り時間を補正する</a></li>
+          <li><a href="#levels">レベルや休憩を移動する</a></li>
+          <li><a href="#transitions">0秒になったときと開始予約</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="start">
+          <h2>開始・一時停止・再開</h2>
+          <ol>
+            <li>大会を開き、スタッフ画面のヘッダーで「Timer操作を表示」を押します。</li>
+            <li>「開始・再開」を押し、初回は確認画面で「開始する」を押します。現在のレベルと、残り時間が減っていることを確かめます。</li>
+            <li>進行を止めるときは「一時停止」、続けるときは「開始・再開」を押します。</li>
+          </ol>
+          <p class="detail-note">「Structure未設定」と出ている場合は、先に<a href="tournament-setup.html#structure">通常Levelを設定</a>します。すぐに試したいときは、ホームのEX TRIALで設定済みのレベルを使えます。</p>
+        </section>
+
+        <section id="adjust">
+          <h2>残り時間を補正する</h2>
+          <dl class="screen-key">
+            <div><dt>1分進める・10分進める</dt><dd>残り時間を減らします。たとえば残り12分で「1分進める」を押すと残り11分になります。</dd></div>
+            <div><dt>1分戻す・10分戻す</dt><dd>残り時間を増やします。現在のレベルや休憩の境界を越える場合は、前後の行にも補正が及びます。</dd></div>
+          </dl>
+          <p>時間補正はUndoの対象外です。押し間違えた場合は、現在のレベルと残り時間を確認し、反対方向の補正で調整します。</p>
+        </section>
+
+        <section id="levels">
+          <h2>レベルや休憩を移動する</h2>
+          <p>「次のレベルへ」「前のレベルへ」は、休憩を含めて前後1行ずつ移動します。複数行先へ進むときは「指定レベルへジャンプ」を押し、移動先のLevelまたはBreakを選びます。</p>
+          <figure><a href="images/timer-jump.png"><img src="images/timer-jump.png" width="1440" height="900" alt="指定レベルへジャンプの選択画面。現在行と移動先のレベル・休憩が並ぶ" loading="lazy"></a><figcaption>移動先の行を選ぶと、その行の予定時間が残り時間になります。</figcaption></figure>
+          <p>タイマーが稼働中なら、移動後も稼働を続けます。進行を止めたまま移動先を確認したいときは、先に一時停止します。</p>
+        </section>
+
+        <section id="transitions">
+          <h2>0秒になったときと開始予約</h2>
+          <p>残り時間が0になると、通知音が鳴り、次のLevelまたはBreakが自動で始まります。休憩が終わったときも同じです。最後の行に達すると、タイマーは0秒で停止します。</p>
+          <p>開始を予約するには、大会開始前に「大会設定」→「基本情報」で「開始時刻指定モード」を設定します。予定時刻を過ぎてから大会を開き直した場合は、スタッフが「今すぐ開始」で確定します。</p>
+          <p class="related-link"><a href="participant-display.html">参加者向けタイマーを会場モニターに映す →</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>
