@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使い方ガイド | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+  <script src="search.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="#topics">機能一覧</a>
+        <a href="#instructions">操作手順</a>
+      </nav>
+    </div>
+  </header>
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="wrap hero-inner">
+      <div class="hero-content">
+        <h1 id="title">使い方ガイド</h1>
+        <p>大会の準備から当日の運営まで。<br class="desktop-break">やりたい操作や画面名から探せます。</p>
+        <div id="search-tools" hidden>
+          <form role="search" id="search-form">
+            <span class="search-icon" aria-hidden="true"></span>
+            <label class="sr-only" for="query">操作・機能を検索</label>
+            <input id="query" type="search" placeholder="操作・機能を検索" autocomplete="off" aria-controls="topics">
+            <button id="clear" type="button" hidden>クリア</button>
+          </form>
+          <div class="search-suggestions" role="group" aria-label="検索の例">
+            <button type="button" data-query="ブラインド">ブラインド</button>
+            <button type="button" data-query="受付">受付</button>
+            <button type="button" data-query="別モニター">別モニター</button>
+          </div>
+        </div>
+      </div>
+      <a class="hero-preview" href="#timer">
+        <span class="preview-title">スタッフ画面でタイマーを操作 <span aria-hidden="true">↗</span></span>
+        <img src="images/timer.png" width="1424" height="835" alt="">
+      </a>
+    </div>
+  </section>
+
+  <main id="main" class="wrap">
+    <section id="quick-start" aria-labelledby="quick-title">
+      <h2 id="quick-title">まずはここから</h2>
+      <div class="quick-grid">
+        <a href="#create"><strong>大会を作る</strong><span>モードを選んで、新しい大会を準備する</span><span class="quick-arrow" aria-hidden="true">→</span></a>
+        <a href="#timer"><strong>タイマーを動かす</strong><span>開始・一時停止とレベル移動</span><span class="quick-arrow" aria-hidden="true">→</span></a>
+        <a href="#entry"><strong>エントリーを受け付ける</strong><span>人数を追加する・座席を決める</span><span class="quick-arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section id="topics" aria-labelledby="topics-title">
+      <h2 id="topics-title" tabindex="-1">機能一覧</h2>
+      <p id="search-status" role="status" hidden></p>
+      <div class="topic-grid">
+        <section class="topic-group" aria-labelledby="preparation">
+          <h3 id="preparation">大会の準備</h3>
+          <ul>
+            <li data-keywords="新規Tournament トーナメント 作成 モード NLH MIX ミックス 初期スタック"><a href="#create">大会を作る</a><p>簡易モードとシート管理モードを選ぶ。</p></li>
+            <li data-keywords="Structure ストラクチャー レベル Level ブレイク Break アンティ 休憩時間"><strong>ブラインド・休憩を設定する</strong><p>「構成・プライズ」→「ストラクチャー」でレベルや休憩を編集する。</p></li>
+            <li data-keywords="Late Registration レイトレジスト 締め切り 受付期限"><strong>受付の締切を設定する</strong><p>「ストラクチャー」でレイトレジスト締切のレベルや休憩を選ぶ。</p></li>
+            <li data-keywords="予約 スケジュール scheduled start 開始前"><strong>開始時刻を指定する</strong><p>開始前に「大会設定」→「基本情報」で設定する。</p></li>
+            <li data-keywords="アーリーバード Early Bird Add-on スタック調整 Stack Adjustment 持ち込みチップ"><strong>初期スタック・早期受付ボーナスを確認する</strong><p>「大会設定」→「スタック」で初期スタックを確認し、Early BirdやAdd-onを設定する。</p></li>
+          </ul>
+        </section>
+        <section class="topic-group" aria-labelledby="operations">
+          <h3 id="operations">大会中の操作</h3>
+          <ul>
+            <li data-keywords="クロック Timer スタート ストップ 一時停止 再開 時間補正 スキップ"><a href="#timer">タイマーを動かす</a><p>開始・一時停止・再開と、レベル移動。</p></li>
+            <li data-keywords="新規エントリー エントリー受付 リエントリー Entry Re-entry 参加者追加 プレイヤー 参加登録 配席 抽選 SeatDraw"><a href="#entry">エントリーを受け付ける</a><p>簡易モードでは人数を登録。シート管理モードでは着席先も登録する。</p></li>
+            <li data-keywords="飛び バスト Bust アドオン Add-on 人数補正 Stack Adjustment"><strong>Bust・Add-on・人数補正を記録する</strong><p>簡易モードでは「トーナメント」で人数を操作する。シート管理モードでは対象のSeatや運営メニューを確認する。</p></li>
+            <li data-keywords="Waiting Queue 待機 順番待ち 満席 整理番号 空席 受付見込み EX"><strong>Waitingを管理する</strong><p>シート管理モードで待機者を登録し、空席ができたら着席先を確定する。</p></li>
+            <li data-keywords="テーブル Table Seat 座席 卓移動 卓閉鎖 席替え 卓分け バランス 卓数 EX"><strong>卓を追加・移動・閉鎖する</strong><p>「プレイヤー管理」や「卓管理」を使う。移動・閉鎖の候補はスタッフが確認して確定する。</p></li>
+            <li data-keywords="Undo 取り消し やり直し 誤操作 終了 完了 再開"><strong>操作を取り消す・大会を終了する</strong><p>スタッフ画面でUndoや大会終了の操作を確認する。</p></li>
+          </ul>
+        </section>
+        <section class="topic-group" aria-labelledby="presentation">
+          <h3 id="presentation">表示・音声・印刷</h3>
+          <ul>
+            <li data-keywords="参加者向け表示 外部ディスプレイ 別モニター 全画面 プロジェクター マルチ ディスプレイ 画面出力"><strong>参加者向けタイマーを表示する</strong><p>「クロック設定」→「参加者向け表示」で表示先を選ぶ。複数画面への同時表示はPlus以上。</p></li>
+            <li data-keywords="クロック設定 外観 テーマ 配色 カラー レイアウト ロゴ 背景 文字サイズ テロップ Plus"><strong>表示の見た目を調整する</strong><p>「クロック設定」で表示をプレビューする。自由な色指定、素材、テロップはPlus以上。</p></li>
+            <li data-keywords="クロック設定 表示・音声 通知音 アラーム チャイム 効果音 音量 Plus"><strong>タイマーの通知音を調整する</strong><p>「クロック設定」の「表示・音声」で確認する。独自の通知音はPlus以上。</p></li>
+            <li data-keywords="サーマル チケット 印刷 プリンター 発券 ログ テスト EX"><strong>チケットの印刷を設定する</strong><p>「大会設定」→「チケット印刷」で確認する。本番発券はEXの実験機能。</p></li>
+          </ul>
+        </section>
+        <section class="topic-group" aria-labelledby="files">
+          <h3 id="files">プライズ・データ・設定</h3>
+          <ul>
+            <li data-keywords="Prize プライズ 賞金 景品 アイテム 順位 パーセント 配分 EX"><strong>プライズを設定する</strong><p>「構成・プライズ」→「プライズ」で順位ごとの内容を設定する。割合による自動配分はEX。</p></li>
+            <li data-keywords="CSV 読み込み 取り込み インポート エクスポート Structure Prize"><strong>ストラクチャー・プライズをCSVで取り込む</strong><p>「構成・プライズ」→「CSV・エクスポート」を開く。ストラクチャーCSVはPlus以上、プライズ割合CSVの取り込みはEX。</p></li>
+            <li data-keywords="保存 復元 ロード 再開 バックアップ mgpack インポート エクスポート 大会データ 移行"><strong>大会を開き直す・ファイルで持ち運ぶ</strong><p>運営状態や確定した設定は自動保存される。ホームから「開く」、ファイルに書き出すときは「大会設定」→「大会データ」。</p></li>
+            <li data-keywords="ホーム 一覧 絞り込み NLH MIX 簡易モード シート管理モード グループ フォルダー Plus"><strong>ホームで大会を探す・整理する</strong><p>モードやゲーム形式で絞り込む。大会のグループ分けはPlus以上。</p></li>
+            <li data-keywords="リセット 初期化 削除 簡易モードへ変換 大会データ"><strong>大会をリセットする・運用モードを変換する</strong><p>「大会設定」→「大会データ」で操作する。変換を確定すると卓・Seat・Waitingのデータが削除される。</p></li>
+            <li data-keywords="ライセンス mglicense Free Plus EX TRIAL エディション 体験版 サンプル"><strong>エディションを確認する・EX TRIALで試す</strong><p>ライセンス情報で利用中のエディションを確認する。シート管理の練習にはホームからEX TRIALを開く。</p></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section id="instructions" aria-labelledby="instructions-title">
+      <h2 id="instructions-title">画面で見る操作手順</h2>
+      <article id="create">
+        <h3>大会を作る</h3>
+        <ol>
+          <li>ホーム画面で「新規Tournament」を押します。</li>
+          <li>人数だけで進行するなら「簡易モード」、卓とSeatを管理するなら「シート管理モード」を選びます。シート管理モードで大会を新規作成するにはEXが必要です。</li>
+          <li>「Tournament名」、ゲーム形式、1 Entryあたりの初期スタックを入力し、「Tournamentを作成」を押します。</li>
+          <li>作成後は「構成・プライズ」→「ストラクチャー」で通常レベルや休憩を追加し、「Structureを確定」を押します。</li>
+        </ol>
+        <figure><a href="images/create.png"><img src="images/create.png" alt="新規Tournamentの作成画面。大会名と運用モードの選択欄" loading="lazy"></a><figcaption>大会を作る画面。画像を開くと細部を確認できます。</figcaption></figure>
+      </article>
+      <article id="timer">
+        <h3>タイマーを動かす</h3>
+        <ol>
+          <li>大会を開き、ヘッダーの「Timer操作を表示」を押します。「Structure未設定」と出ている場合は、先に通常レベルを設定します。すぐに練習したいときはホームのEX TRIALを開くと、レベルが設定済みです。</li>
+          <li>「開始・再開」を押し、初回の確認ダイアログで「開始する」を押します。「一時停止」で止め、同じ場所の「開始・再開」で続きから進行できます。</li>
+          <li>時間を調整するときは「1分戻す」「1分進める」などを使います。レベルを移動するときは「次のレベルへ」や「指定レベルへジャンプ」を使い、変更後のレベルと残り時間を確認します。</li>
+        </ol>
+        <figure><a href="images/timer.png"><img src="images/timer.png" alt="スタッフ画面のクロック。残り時間、ブラインドとタイマー操作" loading="lazy"></a><figcaption>スタッフ画面で進行を確認しながらタイマーを操作します。</figcaption></figure>
+      </article>
+      <article id="entry">
+        <h3>エントリーを受け付ける</h3>
+        <h4>簡易モードで人数を追加する</h4>
+        <ol>
+          <li>「トーナメント」タブの「プレイヤー管理」で、初参加は「Total Players」の「+1」を押します。</li>
+          <li>再参加は「運営メニュー」の「Re-entries」の「+1」を押します。登録後は「Total Entries」と「Active」を確認します。</li>
+        </ol>
+        <figure><a href="images/entry-simple.png"><img src="images/entry-simple.png" alt="簡易モードのトーナメントタブ。Total PlayersとRe-entryの人数操作" loading="lazy"></a><figcaption>簡易モードのプレイヤー管理と運営メニュー。</figcaption></figure>
+        <h4>シート管理モードで着席先を決める</h4>
+        <ol>
+          <li>スタッフ画面上部の「エントリー受付」を開きます。練習するときはホームのEX TRIALを利用できます。</li>
+          <li>初参加は「新規エントリー」、再参加は「リエントリー」を選びます。</li>
+          <li>候補の卓とSeatを確認します。「スタッフが指定」では着席先を選んで「Seatを確定」を押します。抽選する場合は「シート抽選」を選びます。満席のときはWaitingで待機者を管理できます。</li>
+        </ol>
+        <figure><a href="images/entry-seat.png"><img src="images/entry-seat.png" alt="シート管理モードの着席先を確定する画面。新規エントリーとリエントリーの選択肢" loading="lazy"></a><figcaption>EX TRIALで開いた「エントリー受付」。</figcaption></figure>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>MG Tournament Director 使い方ガイド</span><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>
