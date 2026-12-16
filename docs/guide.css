@@ -74,7 +74,12 @@ h2 { margin-bottom: 16px; font-size: clamp(1.36rem, 2.4vw, 1.78rem); font-weight
 .quick-grid a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); box-shadow: var(--shadow); text-decoration: none; }
 .quick-grid a:hover { border-color: #8db4ef; background: #f9fbff; color: var(--accent); }
 .quick-grid a > span { color: var(--muted); font-size: 0.89rem; }
-.quick-grid .quick-arrow { display: grid; place-items: center; grid-column: 2; grid-row: 1 / span 2; width: 34px; height: 34px; border-radius: 9px; background: #eaf2ff; color: var(--accent); font-size: 1.13rem; }
+.quick-arrow { display: grid; place-items: center; grid-column: 2; grid-row: 1 / span 2; width: 34px; height: 34px; border-radius: 9px; background: #eaf2ff; color: var(--accent); font-size: 1.13rem; }
+.start-path { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 14px; padding: 16px 20px; border: 1px solid #bad1f3; border-radius: 14px; background: #edf4ff; color: var(--ink); text-decoration: none; }
+.start-path:hover { border-color: #78a4e6; color: var(--accent); }
+.start-path > span:first-child { display: grid; gap: 3px; }
+.start-path > span:first-child > span { color: var(--muted); font-size: 0.9rem; }
+.start-path .quick-arrow { flex: 0 0 34px; background: white; }
 .topic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
 .topic-group { padding: 18px 22px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
 .topic-group h3 { display: flex; align-items: center; gap: 9px; font-size: 1.08rem; }

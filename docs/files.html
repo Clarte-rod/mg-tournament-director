@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ホームから保存した大会を開き直す方法と、別のPCへ引き継ぐ方法を案内します。大会全体の持出しと、設定だけのCSVは用途に応じて使い分けます。">
+  <title>大会の保存・持ち運び・CSV | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">大会の保存・持ち運び・CSV</span>
+    </nav>
+    <header class="detail-header">
+      <h1>大会の保存・持ち運び・CSV</h1>
+      <p>ホームから保存した大会を開き直す方法と、別のPCへ引き継ぐ方法を案内します。大会全体の持出しと、設定だけのCSVは用途に応じて使い分けます。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/guide-tournament-data.png"><img src="images/guide-tournament-data.png" width="1440" height="900" alt="大会設定の大会データ画面。大会のエクスポートとリセットなどの操作"></a>
+        <figcaption>「大会設定」→「大会データ」で大会ファイルの書き出しやリセットを行います。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#home">保存した大会を探す・開き直す</a></li>
+          <li><a href="#transfer">大会を別のPCへ持ち運ぶ（.mgpack）</a></li>
+          <li><a href="#csv">ストラクチャーやPrize割合をCSVで受け渡す</a></li>
+          <li><a href="#reset">リセット・変換・削除を使い分ける</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="home">
+          <h2>保存した大会を探す・開き直す</h2>
+          <p>運営状態や確定済みの設定は自動保存されます。「一覧へ戻る」でホームに戻り、該当大会の「開く」を押します。見つからないときは、簡易モード・シート管理モードやNLH・MIXの絞り込みを確認します。「絞り込みを解除」ですべての大会を表示できます。</p>
+          <p>Plus以上では大会をグループ分けできます。定例会やシーズンごとにまとめると、目的の大会を探しやすくなります。</p>
+          <p>入力中の変更は、画面の「確定」や「更新」を押して反映します。閉じる前に未確定変更のダイアログが出たときは、必要に応じて編集画面へ戻ります。</p>
+          <figure class="home-screenshot">
+            <a href="images/create-home.png"><img src="images/create-home.png" width="1440" height="900" alt="ホームに並ぶ絞り込みボタン、大会のタグ、開くボタン" loading="lazy"></a>
+            <figcaption>モードやゲーム形式のタグで、ホームの一覧を絞り込めます。</figcaption>
+          </figure>
+        </section>
+
+        <section id="transfer">
+          <h2>大会を別のPCへ持ち運ぶ（.mgpack）</h2>
+          <ol>
+            <li>大会を開き、「大会設定」→「大会データ」→「.mgpackをエクスポート」を押します。</li>
+            <li>書き出したファイルを移行先のPCに渡し、ホームの「ファイルを読み込む」から選びます。</li>
+            <li>同じ大会がある場合は、上書きするかコピーとして登録するかを選びます。既存大会も保存しておきたい場合は、コピーで進めます。</li>
+            <li>取り込み後は大会名、進行状況、素材、表示を確認します。シート管理モードの通常大会を開くには移行先もEXが必要です。</li>
+          </ol>
+          <p>持出し用ファイルには、確定済みの大会データと大会で使う対応素材が入ります。印刷先とテスト印刷の状態、チケットログは持ち越されないため、移行先で印刷設定を確認します。</p>
+        </section>
+
+        <section id="csv">
+          <h2>ストラクチャーやPrize割合をCSVで受け渡す</h2>
+          <ol>
+            <li>「構成・プライズ」→「CSV・エクスポート」を開き、「Structure CSV」または「Prize割合テンプレートCSV」を選びます。</li>
+            <li>対応した設定を「CSVへ出力」するか、「CSVを取り込む」でファイルを選びます。既存設定をひな形にする場合は、一度出力したCSVを使うと列を確認しやすくなります。</li>
+            <li>取込プレビューで件数と内容を確認します。エラーがあれば修正・再検証するか、対象の行を除外してから「CSV取込を確定」を押します。</li>
+          </ol>
+          <p>ストラクチャーCSVはPlus以上、Prize割合テンプレートの取り込みはEXです。CSVは設定の受け渡しに使い、人数・座席・タイマーを含む大会全体の移行には <a href="#transfer">.mgpack</a> を使います。</p>
+          <p class="detail-note">進行中にストラクチャーCSVを確定すると、レベルや休憩を全置換し、タイマーの進行を破棄して開始前に戻ります。</p>
+          <figure>
+            <a href="images/guide-csv.png"><img src="images/guide-csv.png" width="1440" height="900" alt="CSV入出力画面。Structure CSVとPrize割合テンプレートCSVの取込・出力" loading="lazy"></a>
+            <figcaption>持ち運びたい設定に対応する欄で、取り込みや出力を行います。</figcaption>
+          </figure>
+        </section>
+
+        <section id="reset">
+          <h2>リセット・変換・削除を使い分ける</h2>
+          <dl class="screen-key">
+            <div><dt>大会をリセット</dt><dd>「大会設定」→「大会データ」で操作し、確定済みの大会設定を使いながら運営状態を開始前へ戻します。</dd></div>
+            <div><dt>簡易モードに変換</dt><dd>シート管理モードの大会から卓・Seat・Waitingのデータを削除します。変換後はシート管理モードへ戻せません。</dd></div>
+            <div><dt>大会を削除</dt><dd>ホームの対象行のメニューから削除できます。大会名と確認画面を見てから確定します。</dd></div>
+          </dl>
+          <p>現在の大会も残したい場合は、これらの操作前に <a href="#transfer">.mgpackをエクスポート</a>して保管します。</p>
+        </section>
+        <p class="related-link">次に読む　<a href="getting-started.html">大会前から終了までの流れを確認する →</a></p>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="受付後の人数とチップを、現場の状況に合わせて管理します。通常の記録、入力漏れの補正、大会終了の操作をまとめました。">
+  <title>Bust・Add-on・人数補正・大会終了 | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">Bust・Add-on・人数補正・大会終了</span>
+    </nav>
+    <header class="detail-header">
+      <h1>Bust・Add-on・人数補正・大会終了</h1>
+      <p>受付後の人数とチップを、現場の状況に合わせて管理します。通常の記録、入力漏れの補正、大会終了の操作をまとめました。</p>
+    </header>
+    <div class="detail-layout">
+      <figure class="detail-cover">
+        <a href="images/guide-counts.png"><img src="images/guide-counts.png" width="1440" height="900" alt="スタッフ画面のチップ設定、Add-on、大会人数の補正欄"></a>
+        <figcaption>トーナメントタブではチップの増減やAdd-on、人数補正を扱えます。</figcaption>
+      </figure>
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#bust-add-on">BustとAdd-onを記録する</a></li>
+          <li><a href="#stack">初期スタック・アーリーバード・チップ調整</a></li>
+          <li><a href="#correct">入力漏れや誤操作を訂正する</a></li>
+          <li><a href="#finish">大会を終了する・再開する</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="bust-add-on">
+          <h2>BustとAdd-onを記録する</h2>
+          <dl class="screen-key">
+            <div><dt>簡易モードのBust</dt><dd>「トーナメント」→「プレイヤー管理」の「Bust」で「+1」を押します。Activeが減ったことを確認します。</dd></div>
+            <div><dt>シート管理モードのBust</dt><dd>「プレイヤー管理」→「卓・Seat」で対象の在席Seatを選び、Bustの操作を行います。Seat Openモードでは在席Seatを押すと即時に空席化するため、使う前に対象席を確認します。</dd></div>
+            <div><dt>Add-on</dt><dd>簡易モードでは「運営メニュー」の「Add-ons」を操作します。シート管理モードでは「トーナメント」のAdd-on欄で増減または合計値の入力を行い、必要に応じて確定します。</dd></div>
+          </dl>
+          <p>Add-onのチップは「大会設定」→「スタック」で1回あたりの点数を、Prizeへの算入額は「構成・プライズ」→「プライズ」で設定します。</p>
+        </section>
+
+        <section id="stack">
+          <h2>初期スタック・アーリーバード・チップ調整</h2>
+          <ol>
+            <li>「大会設定」→「スタック」を開き、作成時に設定した「1 Entryあたりの初期スタック」と、Add-onの持ち込みチップを確認します。</li>
+            <li>アーリーバードを使う場合は、有効化して締切、固定点数または割合、リエントリーを対象に含めるかを設定し、「アーリーバード設定を保存」を押します。</li>
+            <li>大会全体からチップを除いたり追加したりした場合は、「トーナメント」タブの「大会全体のチップ増減（Stack Adjustment）」に加減算値を入力し、「チップ設定を更新」を押します。</li>
+          </ol>
+          <p>シート管理モードで締切前にWaitingへ登録した場合は、登録時点の加算点数が保持されます。着席が締切後でも、その登録分は着席時に付与されます。</p>
+          <figure>
+            <a href="images/guide-stack.png"><img src="images/guide-stack.png" width="1440" height="900" alt="大会設定のスタック画面。初期スタック、Add-on、アーリーバードの項目" loading="lazy"></a>
+            <figcaption>初期スタックを確認し、Add-onとアーリーバードの条件を設定します。</figcaption>
+          </figure>
+        </section>
+
+        <section id="correct">
+          <h2>入力漏れや誤操作を訂正する</h2>
+          <p>直前の確定操作を誤った場合は、ヘッダーの「Undo」を使います。タイマーの分単位の時間補正など、対応しない操作もあります。</p>
+          <p>運営の途中で実数とのズレに気づいた場合は、「トーナメント」の「大会人数を補正」で、確認できた実数を入力して「人数補正を確定」します。通常の受付・Bust・Add-onは、それぞれの記録ボタンを使います。</p>
+          <p>シート管理モードでは卓の在席数も確認してください。人数だけを合わせても、現場で座っている席は変わらないため、卓・Seatの状態と照合します。</p>
+        </section>
+
+        <section id="finish">
+          <h2>大会を終了する・再開する</h2>
+          <ol>
+            <li>大会を終えるときはスタッフ画面上部の「Tournament終了」を押します。</li>
+            <li>タイマーと大会の状態を確認し、終了を確定します。終了した大会もホームの一覧に残ります。</li>
+            <li>終了後に運営を続ける場合は、該当大会を開いて「Tournament再開」を押し、確認画面に従います。</li>
+          </ol>
+          <p>Waitingが残っている大会を再開する場合は、待機者の一覧を維持するか削除するかを確認できます。</p>
+          <figure>
+            <a href="images/guide-finish.png"><img src="images/guide-finish.png" width="1440" height="900" alt="Tournamentを終了する前の確認ダイアログ" loading="lazy"></a>
+            <figcaption>確定する前に、表示された大会の状態を確認します。</figcaption>
+          </figure>
+        </section>
+        <p class="related-link">次に読む　<a href="files.html">大会を保存・移行する →</a></p>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>
