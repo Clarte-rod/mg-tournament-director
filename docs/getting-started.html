@@ -28,9 +28,22 @@
       <p>EX TRIALで画面を触ってから、本番用の大会を準備しましょう。受付、タイマー、会場表示、終了後の保存までを順に確認できます。</p>
     </header>
     <div class="detail-layout">
-      <figure class="detail-cover home-screenshot">
-        <a href="images/create-home.png"><img src="images/create-home.png" width="1440" height="900" alt="ホーム画面の保存済み大会一覧。EX TRIALの行と新規Tournamentボタン"></a>
-        <figcaption>アプリを開くとホームが表示されます。EX TRIALは操作練習用の大会です。</figcaption>
+      <figure id="home-buttons" class="click-guide detail-cover">
+        <a href="images/guide-click-home.png" aria-label="大会一覧のホーム画面の画像を拡大">
+          <img src="images/guide-click-home.png" width="1424" height="835" alt="大会一覧のホーム画面">
+          <span class="click-target" style="--left: 64.03%; --top: 5.17%; --width: 12.27%; --height: 4.98%" aria-hidden="true"><span class="click-number">1</span></span>
+          <span class="click-target" style="--left: 79.12%; --top: 23.57%; --width: 4.41%; --height: 4.98%" aria-hidden="true"><span class="click-number">2</span></span>
+          <span class="click-target" style="--left: 77.04%; --top: 5.17%; --width: 11.17%; --height: 4.98%" aria-hidden="true"><span class="click-number">3</span></span>
+          <span class="click-target at-edge" style="--left: 95.03%; --top: 93.92%; --width: 3.85%; --height: 4.17%" aria-hidden="true"><span class="click-number">4</span></span>
+        </a>
+        <figcaption>
+          <ul>
+            <li><span class="click-number">1</span><span>「ファイルを読み込む」</span></li>
+            <li><span class="click-number">2</span><span>EX TRIALの「開く」</span></li>
+            <li><span class="click-number">3</span><span>「新規Tournament」</span></li>
+            <li><span class="click-number">4</span><span>右下のライト・ダーク切り替え</span></li>
+          </ul>
+        </figcaption>
       </figure>
       <nav class="detail-toc" aria-label="このページの目次">
         <h2>このページの目次</h2>
@@ -112,13 +125,17 @@
 
         <section id="staff-theme">
           <h2>ライト・ダークテーマを切り替える</h2>
-          <p>スタッフ画面のホーム（大会一覧）で、右下の太陽／月のスイッチを押します。大会を開いている場合は、「一覧へ戻る」でホームに戻ってから切り替えます。選んだテーマは次回の起動時にも使われます。</p>
+          <p>スタッフ画面のホーム（大会一覧）で、右下の太陽／月のスイッチを押します。大会を開いている場合は、「一覧へ戻る」でホームに戻ってから切り替えます。選んだテーマは次回の起動時にも使われます。 <a href="#home-buttons">ホーム画面の図の④を見る</a>。</p>
           <p>会場に映すタイマーの配色は、<a href="display-settings.html#theme">「クロック設定」→「表示・音声」</a>で大会ごとに調整します。</p>
         </section>
 
         <section id="menu-bar">
           <h2>メニューバーの設定</h2>
           <p>Windowsはスタッフウィンドウ上部、Macはアプリを手前に表示した状態で画面上端のメニューバーから「設定」を開きます。</p>
+          <dl class="menu-paths" aria-label="メニューバーの操作経路">
+            <div><dt>エディションを確認</dt><dd><kbd>設定</kbd> → <kbd>ライセンス情報</kbd></dd></div>
+            <div><dt>会場モニターを選ぶ</dt><dd><kbd>設定</kbd> → <kbd>表示先ディスプレイ</kbd></dd></div>
+          </dl>
           <dl class="screen-key">
             <div id="license-menu"><dt>ライセンス情報</dt><dd>別ウィンドウの「ライセンス名」で、現在のエディションを確認します。<a href="editions.html">使える機能を比較する</a></dd></div>
             <div id="display-menu"><dt>表示先ディスプレイ</dt><dd>接続中のディスプレイを別ウィンドウで確認し、参加者向けタイマーを開く・閉じる・表示先を切り替える操作ができます。<a href="participant-display.html#open">会場モニターに映す手順を見る</a></dd></div>

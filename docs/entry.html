@@ -27,11 +27,7 @@
       <h1>エントリーを受け付ける</h1>
       <p>初参加とリエントリーを記録します。簡易モードでは人数を更新し、シート管理モードでは受付とあわせて着席先を決めます。</p>
     </header>
-    <div class="detail-layout">
-      <figure class="detail-cover">
-        <a href="images/entry-seat.png"><img src="images/entry-seat.png" width="1424" height="835" alt="シート管理モードの着席先を確定する画面。新規エントリー・リエントリー、抽選方法、候補Seatの選択欄"></a>
-        <figcaption>シート管理モードの「エントリー受付」。スタッフが候補を確認して確定します。</figcaption>
-      </figure>
+    <div class="detail-layout detail-layout-text">
       <nav class="detail-toc" aria-label="このページの目次">
         <h2>このページの目次</h2>
         <ul>
@@ -50,7 +46,19 @@
             <li>Bustした人が再参加する場合は、先にBustが記録されていることを確認し、「運営メニュー」の「Re-entries」で「+1」を押します。</li>
             <li>「Total Entries」と「Active」を確認し、受付した人数が反映されているか確認します。</li>
           </ol>
-          <figure><a href="images/entry-simple.png"><img src="images/entry-simple.png" width="1424" height="835" alt="簡易モードにあるTotal Players、Bust、Re-entries、Add-onsの人数操作" loading="lazy"></a><figcaption>初参加は「Total Players」、リエントリーは「Re-entries」で記録します。</figcaption></figure>
+          <figure class="click-guide" style="--shot-width: 1354px">
+            <a href="images/guide-click-counts.png" aria-label="簡易モードの人数操作の画像を拡大">
+              <img src="images/guide-click-counts.png" width="1354" height="154" alt="簡易モードの人数操作" loading="lazy">
+              <span class="click-target" style="--left: 43.10%; --top: 46.98%; --width: 5.20%; --height: 24.93%" aria-hidden="true"><span class="click-number">1</span></span>
+              <span class="click-target at-edge" style="--left: 91.64%; --top: 46.98%; --width: 5.20%; --height: 24.93%" aria-hidden="true"><span class="click-number">2</span></span>
+            </a>
+            <figcaption>
+              <ul>
+                <li><span class="click-number">1</span><span>TOTAL PLAYERSの「+1」で初参加を受付</span></li>
+                <li><span class="click-number">2</span><span>BUSTの「+1」で退席を記録</span></li>
+              </ul>
+            </figcaption>
+          </figure>
         </section>
 
         <section id="seat">
@@ -60,6 +68,23 @@
             <li>スタッフが席を指定する場合は「スタッフが指定」を選び、候補から卓とSeatを選びます。抽選なら「シート抽選」を選びます。</li>
             <li>「Seatを確定」を押します。抽選結果の画面が表示されたときは、決まった卓とSeatを確認して「OK」を押します。</li>
           </ol>
+          <figure class="click-guide">
+            <a href="images/entry-seat.png" aria-label="シート管理モードの着席先を確定する画面の画像を拡大">
+              <img src="images/entry-seat.png" width="1424" height="835" alt="シート管理モードの着席先を確定する画面" loading="lazy">
+              <span class="click-target" style="--left: 28.51%; --top: 36.53%; --width: 21.06%; --height: 6.59%" aria-hidden="true"><span class="click-number">1</span></span>
+              <span class="click-target" style="--left: 50.42%; --top: 43.23%; --width: 21.06%; --height: 6.59%" aria-hidden="true"><span class="click-number">2</span></span>
+              <span class="click-target" style="--left: 28.65%; --top: 52.10%; --width: 41.71%; --height: 6.11%" aria-hidden="true"><span class="click-number">3</span></span>
+              <span class="click-target" style="--left: 61.73%; --top: 88.62%; --width: 9.55%; --height: 5.27%" aria-hidden="true"><span class="click-number">4</span></span>
+            </a>
+            <figcaption>
+              <ul>
+                <li><span class="click-number">1</span><span>「新規エントリー」または「リエントリー」</span></li>
+                <li><span class="click-number">2</span><span>手で選ぶ場合は「スタッフが指定」</span></li>
+                <li><span class="click-number">3</span><span>一覧から卓・Seatを選ぶ</span></li>
+                <li><span class="click-number">4</span><span>「Seatを確定」</span></li>
+              </ul>
+            </figcaption>
+          </figure>
           <p class="detail-note">「リエントリー」が選べないときは、先に対象のBustが記録されているか確認します。未処理のBustがある場合にリエントリーを登録できます。</p>
         </section>
 
