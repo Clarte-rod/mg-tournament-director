@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MG Tournament Directorの練習用NLH大会と、休憩やメモを含むNLH・MIXストラクチャーCSVを配布します。">
+  <meta name="description" content="練習用NLH大会で受付から終了まで試し、EX TRIALで満席時のWaiting登録と着席を練習できます。NLH・MIXのCSVも配布します。">
   <title>練習用データ・CSVテンプレート | MG Tournament Director</title>
   <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
   <link rel="stylesheet" href="guide.css">
@@ -26,7 +26,7 @@
     </nav>
     <header class="download-hero">
       <h1><span>練習用データ・</span><wbr><span>CSVテンプレート</span></h1>
-      <p>設定済みの大会を開いて操作を練習したり、休憩入りの進行表を編集して使ったりできます。</p>
+      <p><a href="#practice">NLH大会を受付から終了まで通す</a>か、<a href="#waiting-practice">EX TRIALでWaitingを練習する</a>ところから始められます。</p>
     </header>
 
     <div class="sample-grid" aria-label="配布ファイル">
@@ -55,7 +55,7 @@
 
     <div class="sample-guide detail-content">
       <section id="practice">
-        <h2>練習用の大会を開く</h2>
+        <h2>NLH大会を受付から終了まで通す</h2>
         <ol>
           <li>上の「練習用大会をダウンロード」で <code>practice-nlh.mgpack</code> を保存します。</li>
           <li>アプリのホームで「ファイルを読み込む」を押してファイルを選び、読み込んだ大会を「開く」で表示します。</li>
@@ -65,13 +65,55 @@
           <a href="images/guide-practice-tournament.png"><img src="images/guide-practice-tournament.png" width="1440" height="900" alt="練習用NLH大会のスタッフ画面。レベル1のタイマーと12人の参加者、人数の調整ボタン" loading="lazy"></a>
           <figcaption>読み込み直後のスタッフ画面。レベル1から、12人が参加している状態で練習できます。</figcaption>
         </figure>
-        <h3>まず試せる操作</h3>
-        <ul>
-          <li><a href="timer.html#start">タイマーを開始・一時停止</a>し、<a href="timer.html#levels">レベル移動</a>で最初の休憩に進む。受付締切は最初の休憩の終了に設定済みです。</li>
-          <li><a href="entry.html#simple">簡易モードでエントリーを追加</a>し、<a href="operations.html#bust-add-on">BustやAdd-onを記録</a>する。</li>
-          <li><a href="participant-display.html#screen">参加者向け表示</a>を開き、タイマーや3位までのプライズを確認する。</li>
-        </ul>
-        <p class="detail-note">このファイルは架空データ入りの簡易大会です。卓・座席・Waitingを練習するときは、ホームに同梱されている <a href="getting-started.html#try">EX TRIAL</a> を開きます。</p>
+        <h3>受付から開き直しまで</h3>
+        <p>読み込み直後の状態では、レベル1の残り時間が15:00で、<strong>TOTAL ENTRIES</strong>と<strong>ACTIVE</strong>はどちらも12です。</p>
+        <ol class="practice-steps">
+          <li>
+            <strong>初参加を1人受け付ける。</strong> 「トーナメント」タブの「プレイヤー管理」で、<a href="entry.html#simple">TOTAL PLAYERSの「+1」</a>を押します。
+            <p><strong>画面で確認。</strong> TOTAL PLAYERS・TOTAL ENTRIES・ACTIVEが12から13になります。</p>
+          </li>
+          <li>
+            <strong>最初の休憩に進む。</strong> 「Timer操作を表示」→「開始・再開」→「開始する」で開始し、レベル1の残り時間が減り始めるのを確認します。「一時停止」を押し、<a href="timer.html#levels">「指定レベルへジャンプ」</a>で最初のBreakを選びます。
+            <p><strong>画面で確認。</strong> 中央の表示が「BREAK」になり、残り時間が10:00で止まります。このサンプルの受付締切は最初の休憩の終了です。</p>
+          </li>
+          <li>
+            <strong>誤って記録したBustを取り消す。</strong> 「トーナメント」タブで<a href="operations.html#bust-add-on">BUSTの「+1」</a>を1回押し、BUSTが1、ACTIVEが12になったことを確認します。続けて画面上部の<a href="operations.html#correct">「Undo」</a>を1回押します。
+            <p><strong>画面で確認。</strong> BUSTが0、ACTIVEが13に戻ります。TOTAL ENTRIESは13のままで、タイマーも休憩のままです。</p>
+          </li>
+          <li>
+            <strong>練習大会を終了する。</strong> <a href="operations.html#finish">「Tournament終了」→「終了を確定」</a>を押します。
+            <p><strong>画面で確認。</strong> タイマーが停止し、画面上部に「Tournament再開」が表示されます。</p>
+          </li>
+          <li>
+            <strong>保存された大会を開き直す。</strong> 「一覧へ戻る」を押し、ホームで同じ練習大会の「開く」を押します。
+            <p><strong>画面で確認。</strong> 「Tournament再開」が表示され、TOTAL ENTRIES・ACTIVEが13、BUSTが0のままです。ここまでで練習は完了です。</p>
+          </li>
+        </ol>
+        <p>会場側の見え方も試す場合は、<a href="participant-display.html#open">参加者向け表示</a>を開いてタイマーとプライズを確認できます。</p>
+      </section>
+
+      <section id="waiting-practice">
+        <h2>EX TRIALで満席からWaiting着席まで試す</h2>
+        <p>ホームの<a href="getting-started.html#try">EX TRIAL</a>を開き、受付中の状態で試します。初期状態は3卓で在席16人、WaitingにはNo.1とNo.2が入っています。以前に操作した場合は、現在の人数と整理番号を基準に増減を確認してください。</p>
+        <ol class="practice-steps">
+          <li>
+            <strong>利用できる席を満席にする。</strong> 「プレイヤー管理」→「卓・Seat」で「Seatブロックモード」を選び、各卓の空席を押して「使用不可」にします。初期状態の空席はTable 1のSeat 8～9、Table 2のSeat 6～9、Table 3のSeat 5～9です。
+            <p><strong>画面で確認。</strong> 3卓すべてで「空席」がなくなり、在席の16席と使用不可の席だけになります。</p>
+          </li>
+          <li>
+            <strong>新しい待機者を登録する。</strong> 「プレイヤー管理」の<a href="tables.html#waiting">「Waiting」</a>を開き、「氏名（任意）」に「練習プレイヤー」と入れます。次の整理番号を確認し、「No.3 を追加」（初期状態の例）を押します。
+            <p><strong>画面で確認。</strong> 「練習プレイヤー」が新しい整理番号で一覧に加わり、Waitingが2から3になります。TOTAL ENTRIESとACTIVEは16のままです。</p>
+          </li>
+          <li>
+            <strong>Bustを記録して1席空ける。</strong> 「卓・Seat」に戻り、<a href="operations.html#bust-add-on">「Seat Openモード」</a>でTable 1のSeat 1など、在席の席を1つ押します。
+            <p><strong>画面で確認。</strong> 「着席先を確定」が開き、いま空いた卓・Seatが候補に表示されます。「Waitingから着席」には、最小の整理番号が最初に選ばれます。</p>
+          </li>
+          <li>
+            <strong>練習プレイヤーを着席させる。</strong> 練習では「Waitingから着席」で先ほど控えた番号を選び、空けた卓・Seatを確認して「Seatを確定」を押します。
+            <p><strong>画面で確認。</strong> その番号がWaitingから外れて件数が3から2に戻り、空けたSeatが「在席」になります。大会サマリーではTOTAL ENTRIESが17、BUSTが1、ACTIVEが16になります。</p>
+          </li>
+        </ol>
+        <p class="detail-note">練習用に「使用不可」にした席を戻すには、「Seatブロックモード」で該当するSeatをもう一度押します。</p>
       </section>
 
       <section id="structure-csv">
