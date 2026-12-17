@@ -39,8 +39,11 @@
           <li><a href="#try">EX TRIALで練習する</a></li>
           <li><a href="#practice">サンプルを読み込んで練習する</a></li>
           <li><a href="#before">大会前の準備</a></li>
+          <li><a href="#preflight">本番前チェック</a></li>
           <li><a href="#during">当日の受付から終了まで</a></li>
           <li><a href="#editions">エディションで使える機能</a></li>
+          <li><a href="#staff-theme">ライト・ダークテーマの切り替え</a></li>
+          <li><a href="#menu-bar">メニューバーの設定</a></li>
         </ul>
       </nav>
       <article class="detail-content">
@@ -75,6 +78,20 @@
           </ol>
         </section>
 
+        <section id="preflight">
+          <h2>本番前チェック</h2>
+          <p>当日使うPCと機材で確認します。開始やレベル移動の練習には<a href="samples.html#practice">練習用の大会</a>か<a href="#try">EX TRIAL</a>を使えます。</p>
+          <ul>
+            <li><strong>大会と進行表。</strong> 開く大会名と運用モードを確かめ、最初のLevelのブラインドと残り時間、<a href="structure.html#levels">休憩</a>、<a href="structure.html#late-registration">受付締切</a>を進行表と照合します。<a href="timer.html#transitions">開始時刻を指定</a>している場合は、予定時刻も確認します。</li>
+            <li><strong>受付と卓。</strong> <a href="operations.html#stack">初期スタックや追加チップ</a>を確認します。シート管理モードでは<a href="tables.html#setup">実際に使う卓・席</a>と照合し、満席時の<a href="tables.html#waiting">Waiting</a>の扱いをスタッフ間で確認します。</li>
+            <li><strong>会場モニター。</strong> <a href="participant-display.html#open">参加者向けタイマー</a>を実際に映し、客席から残り時間とブラインドが読めるか確認します。Prizeを掲示する場合は、<a href="prizes.html">順位ごとの内容</a>も確認します。</li>
+            <li><strong>通知音。</strong> <a href="display-settings.html#sound">Level遷移音とTimer終了音を試聴</a>し、会場で使うスピーカーから聞こえることを確認します。</li>
+            <li><strong>チケットを使う場合。</strong> <a href="tickets.html#test">会場のプリンターでテスト印刷</a>し、用紙幅と文字欠けを確認します。</li>
+            <li><strong>大会データの控え。</strong> 設定を確定した大会の<a href="files.html#transfer">.mgpackを書き出し</a>、必要なときに取り出せる場所へ保管します。予備PCを使う場合は、そのPCでも大会を開けることを確認します。</li>
+          </ul>
+          <p><a href="troubleshooting.html">映らない・聞こえないなど、困ったときの対処へ →</a></p>
+        </section>
+
         <section id="during">
           <h2>当日の受付から終了まで</h2>
           <ol>
@@ -88,8 +105,24 @@
         <section id="editions">
           <h2>エディションで使える機能</h2>
           <p>Freeには簡易モードとタイマーなどの基本運営、Plusには複数画面表示やクロックのカスタマイズ、EXにはシート管理や卓移動などの機能が含まれます。</p>
-          <p>現在のエディションは、アプリのメニューバーの「設定」→「ライセンス情報」から確認できます。</p>
+          <p>利用中のエディションは<a href="#license-menu">ライセンス情報</a>から確認できます。</p>
           <p><a href="editions.html">Free・Plus・EXの機能比較を見る →</a></p>
+        </section>
+
+        <section id="staff-theme">
+          <h2>ライト・ダークテーマを切り替える</h2>
+          <p>スタッフ画面のホーム（大会一覧）で、右下の太陽／月のスイッチを押します。大会を開いている場合は、「一覧へ戻る」でホームに戻ってから切り替えます。選んだテーマは次回の起動時にも使われます。</p>
+          <p>会場に映すタイマーの配色は、<a href="display-settings.html#theme">「クロック設定」→「表示・音声」</a>で大会ごとに調整します。</p>
+        </section>
+
+        <section id="menu-bar">
+          <h2>メニューバーの設定</h2>
+          <p>Windowsはスタッフウィンドウ上部、Macはアプリを手前に表示した状態で画面上端のメニューバーから「設定」を開きます。</p>
+          <dl class="screen-key">
+            <div id="license-menu"><dt>ライセンス情報</dt><dd>別ウィンドウの「ライセンス名」で、現在のエディションを確認します。<a href="editions.html">使える機能を比較する</a></dd></div>
+            <div id="display-menu"><dt>表示先ディスプレイ</dt><dd>接続中のディスプレイを別ウィンドウで確認し、参加者向けタイマーを開く・閉じる・表示先を切り替える操作ができます。<a href="participant-display.html#open">会場モニターに映す手順を見る</a></dd></div>
+            <div id="trial-menu"><dt>体験大会を初期状態で再作成</dt><dd>EX TRIALを削除した場合に使えます。確認後、初期データの体験大会が作られます。</dd></div>
+          </dl>
         </section>
         <p class="related-link">次に読む　<a href="tournament-setup.html">本番用の大会を作る →</a></p>
       </article>

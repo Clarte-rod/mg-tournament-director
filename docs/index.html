@@ -24,12 +24,12 @@
     <div class="wrap hero-inner">
       <div class="hero-content">
         <h1 id="title">使い方ガイド</h1>
-        <p>大会の準備から、当日の運営と片付けまで。<br class="desktop-break">やりたい操作や画面名から探せます。</p>
+        <p>大会の準備から、当日の運営と片付けまで。<br class="desktop-break">操作・画面名・困っている症状から探せます。</p>
         <div id="search-tools" hidden>
           <form role="search" id="search-form">
             <span class="search-icon" aria-hidden="true"></span>
-            <label class="sr-only" for="query">操作・機能を検索</label>
-            <input id="query" type="search" placeholder="操作・機能を検索" autocomplete="off" aria-controls="topics">
+            <label class="sr-only" for="query">操作や症状を検索</label>
+            <input id="query" type="search" placeholder="操作や症状を検索" autocomplete="off" aria-controls="topics">
             <button id="clear" type="button" hidden>クリア</button>
           </form>
           <div class="search-suggestions" role="group" aria-label="検索の例">
@@ -37,6 +37,7 @@
             <button type="button" data-query="受付">受付</button>
             <button type="button" data-query="別モニター">別モニター</button>
             <button type="button" data-query="テンプレート">テンプレート</button>
+            <button type="button" data-query="音が出ない">音が出ない</button>
           </div>
         </div>
       </div>
@@ -59,6 +60,14 @@
           <span><strong>練習用データ・CSVテンプレート</strong><span>設定済みのNLH大会と、休憩入りの進行表をダウンロード</span></span>
           <span class="quick-arrow" aria-hidden="true">→</span>
         </a>
+        <a class="start-path" href="getting-started.html#preflight">
+          <span><strong>本番前チェック</strong><span>受付締切、会場モニター、通知音、印刷、大会データの控えを確認する</span></span>
+          <span class="quick-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="start-path" href="troubleshooting.html">
+          <span><strong>困ったとき</strong><span>アプリが落ちた、映らない、音が出ないときの対処を探す</span></span>
+          <span class="quick-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
       <div class="quick-grid">
         <a id="create" href="tournament-setup.html"><strong>大会を作る</strong><span>モードを選んで、新しい大会を準備する</span><span class="quick-arrow" aria-hidden="true">→</span></a>
@@ -74,6 +83,7 @@
         <section class="topic-group" aria-labelledby="preparation">
           <h3 id="preparation">大会前の準備</h3>
           <ul>
+            <li data-keywords="本番前チェック 開始前 開催前 大会前 当日 チェックリスト リハーサル 機材 バックアップ"><a href="getting-started.html#preflight">本番前チェック</a><p>受付締切・進行表から会場モニター・音声・印刷まで確認する。</p></li>
             <li data-keywords="インストール 初回起動 Windows macOS ダウンロード 開けない Mac Intel Appleシリコン exe dmg"><a href="download.html">アプリをダウンロード・インストールする</a><p>Windows・Macの種類に合うファイルを選び、初回起動の手順を確認する。</p></li>
             <li data-keywords="大会作成 新規大会 新規Tournament トーナメント 作成 モード NLH MIX ミックス 初期スタック"><a href="tournament-setup.html">大会を作る</a><p>簡易モードとシート管理モードを選ぶ。</p></li>
             <li data-keywords="Structure ストラクチャー レベル Level ブレイク Break アンティ 休憩時間 ミックス MIX 進行表"><a href="structure.html#levels">ブラインド・休憩を設定する</a><p>レベルの時間とブラインドを設定し、休憩を進行表に入れる。</p></li>
@@ -106,9 +116,27 @@
             <li data-keywords="参加者向け表示 BLINDS ANTE PLAYERS PAUSED Prize 休憩 レイトレジスト 待機"><a href="participant-display.html#screen">参加者向け画面の見方を確認する</a><p>残り時間、現在と次のブラインド、参加人数、入賞順位ごとのPrizeを読む。</p></li>
             <li data-keywords="参加者向け表示 クロック設定 外観 テーマ 配色 カラー レイアウト ロゴ 背景 文字サイズ Plus プレビュー"><a href="display-settings.html">表示の見た目を調整する</a><p>ライブプレビューで確認しながら、表示項目やテーマカラーを変える。</p></li>
             <li data-keywords="ティッカー テロップ お知らせ 文字 スクロール メモ Plus"><a href="display-settings.html#ticker">会場にお知らせを流す</a><p>参加者向け画面の下に、大会のお知らせを表示する。</p></li>
-            <li data-keywords="参加者向け表示 モニター 映らない 認識しない 出ない トラブル 再読込 ディスプレイ 未検出"><a href="participant-display.html#troubleshoot">会場モニターに映らないとき</a><p>接続や表示先を確認し、別の画面への切り替えや一覧の再読込を試す。</p></li>
             <li data-keywords="クロック設定 表示・音声 通知音 アラーム チャイム 効果音 音量 Plus"><a href="display-settings.html#sound">タイマーの通知音を調整する</a><p>レベル遷移と終了時の通知を試聴し、出力先を確認する。</p></li>
             <li data-keywords="サーマル チケット 印刷 プリンター 発券 ログ テスト EX"><a href="tickets.html">チケットの印刷を設定する</a><p>用紙幅と券面を確認し、使うプリンターでテストする。</p></li>
+          </ul>
+        </section>
+        <section class="topic-group" aria-labelledby="app-settings">
+          <h3 id="app-settings">アプリの基本設定</h3>
+          <ul>
+            <li data-keywords="ライトモード ダークモード ライトテーマ ダークテーマ 外観 白 黒 太陽 月 テーマ切り替え"><a href="getting-started.html#staff-theme">ライト・ダークテーマを切り替える</a><p>ホーム右下のスイッチでスタッフ画面の外観を切り替える。</p></li>
+            <li data-keywords="メニューバー 設定 ライセンス確認 ライセンス情報 エディション確認 ライセンス名 Free Plus EX"><a href="getting-started.html#license-menu">ライセンスを確認する</a><p>メニューバーの「設定」からライセンス名を確認する。</p></li>
+            <li data-keywords="メニューバー 設定 画面表示設定 表示先ディスプレイ 画面表示 ディスプレイ設定 外部モニター 全画面"><a href="getting-started.html#display-menu">メニューバーから表示先を設定する</a><p>「設定」→「表示先ディスプレイ」で会場に映す画面を選ぶ。</p></li>
+            <li data-keywords="メニューバー 設定 EX TRIAL 削除 消えた 体験大会 再作成 初期状態 戻す"><a href="getting-started.html#trial-menu">削除した体験大会を作り直す</a><p>「設定」からEX TRIALを初期状態で作り直す。</p></li>
+          </ul>
+        </section>
+        <section class="topic-group" aria-labelledby="troubleshooting">
+          <h3 id="troubleshooting">困ったとき</h3>
+          <ul>
+            <li data-keywords="アプリが落ちた アプリ落ちた クラッシュ 強制終了 異常終了 白画面 固まった 再起動 トラブル 復帰 復旧 自動保存"><a href="troubleshooting.html#recovery">アプリが落ちたときに大会を再開する</a><p>大会を開き直し、タイマーと人数を会場の進行に合わせる。</p></li>
+            <li data-keywords="参加者向け表示 モニター 映らない 認識しない 出ない トラブル 再読込 ディスプレイ 未検出 別モニター"><a href="troubleshooting.html#display">会場モニターに映らない</a><p>モニターの接続と表示先を確認する。</p></li>
+            <li data-keywords="通知音が鳴らない 音が鳴らない 音が聞こえない 無音 スピーカー 音声 出力先 試聴"><a href="troubleshooting.html#sound">通知音が出ない</a><p>出力先と音量を確認し、通知音を試聴する。</p></li>
+            <li data-keywords="印刷が出ない 印刷できない 印刷されない チケット プリンター 発券できない 用紙 印刷エラー"><a href="troubleshooting.html#printing">チケットが印刷できない</a><p>プリンターや印刷結果を確認する。</p></li>
+            <li data-keywords="保存した大会がない 大会が見つからない 大会がない 大会が消えた 大会が開けない ホーム 絞り込み 保存 一覧"><a href="troubleshooting.html#missing-tournament">保存した大会が見つからない</a><p>ホームの絞り込みと大会を開けるエディションを確認する。</p></li>
           </ul>
         </section>
         <section class="topic-group" aria-labelledby="files">

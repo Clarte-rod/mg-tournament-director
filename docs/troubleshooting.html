@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="アプリが落ちたときの大会再開手順と、会場モニター、通知音、印刷、保存済み大会のトラブルへの対処を案内します。">
+  <title>困ったとき | MG Tournament Director</title>
+  <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html"><img src="branding/MGPD_logo_white.svg" width="24" height="24" alt="">MG Tournament Director</a>
+      <nav aria-label="ガイド内の移動">
+        <a href="index.html#topics">機能一覧</a>
+        <a href="index.html#search-form">検索</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap detail-main">
+    <nav class="breadcrumbs" aria-label="現在のページ">
+      <a href="index.html">使い方ガイド</a><span aria-hidden="true">/</span><span aria-current="page">困ったとき</span>
+    </nav>
+    <header class="detail-header">
+      <h1>困ったとき</h1>
+      <p>大会を再開する手順や、会場モニター・通知音・印刷で最初に確認することを、症状から探せます。</p>
+    </header>
+    <div class="detail-layout detail-layout-text">
+      <nav class="detail-toc" aria-label="このページの目次">
+        <h2>このページの目次</h2>
+        <ul>
+          <li><a href="#recovery">アプリが落ちた</a></li>
+          <li><a href="#display">会場モニターに映らない</a></li>
+          <li><a href="#sound">通知音が出ない</a></li>
+          <li><a href="#printing">チケットが印刷できない</a></li>
+          <li><a href="#missing-tournament">保存した大会が見つからない</a></li>
+        </ul>
+      </nav>
+      <article class="detail-content">
+        <section id="recovery">
+          <h2>アプリが落ちたときに大会を再開する</h2>
+          <ol>
+            <li>「管理画面を復旧します」が表示されたら「確定」を押します。管理画面が一度だけ再読み込みされ、ホームに戻ります。アプリが終了した場合や、再起動を案内された場合は、アプリを起動し直します。</li>
+            <li>ホームの大会一覧で、進行していた大会の「開く」を押します。見つからない場合は<a href="#missing-tournament">一覧の絞り込み</a>を確認します。</li>
+            <li>現在のLevelまたはBreak、残り時間、エントリー数と残り人数を会場での進行と照らし合わせます。シート管理モードでは卓・席とWaitingも照合します。差があれば<a href="timer.html#levels">レベル移動</a>や<a href="timer.html#adjust">時間補正</a>、<a href="operations.html#correct">人数補正</a>を使います。</li>
+            <li>会場モニターを使う場合は、<a href="participant-display.html#open">参加者向け表示</a>に同じ大会と残り時間が出ていることを確認します。再開できる状態になったら、「Timer操作を表示」から「開始・再開」を押します。</li>
+          </ol>
+          <p class="detail-note">稼働中だったタイマーは、最後に自動保存した残り時間で一時停止した状態に戻ります。停止していた間の経過時間はスタッフが必要に応じて補正します。保存前の入力や確定前の変更は失われることがあります。</p>
+        </section>
+
+        <section id="display">
+          <h2>会場モニターに映らない</h2>
+          <p>最初に、モニターの電源・入力切替・ケーブルを確認します。PCがモニターを認識している場合は、アプリのメニューバーで<a href="getting-started.html#display-menu">「設定」→「表示先ディスプレイ」</a>を開き、「再読込」と「ディスプレイを識別」を使って確認します。</p>
+          <p><a href="participant-display.html#troubleshoot">表示先が違う・映ったままタイマーが進まないときの手順 →</a></p>
+        </section>
+
+        <section id="sound">
+          <h2>通知音が出ない</h2>
+          <p>大会を開き、「クロック設定」→「表示・音声」でLevel遷移音とTimer終了音を試聴します。聞こえなければ、通知音の出力デバイスと、OSや会場スピーカーのミュート・音量を確認してから試聴し直します。</p>
+          <p><a href="display-settings.html#sound">出力先と通知音を確認する手順 →</a></p>
+        </section>
+
+        <section id="printing">
+          <h2>チケットが印刷できない</h2>
+          <p>プリンターの電源と接続を確かめ、OSのプリンター一覧に表示されるか確認します。送信後にエラーが出た場合は、すでに券が出ていないか、プリンター本体と印刷キューを確認してから再印刷します。</p>
+          <p><a href="tickets.html#trouble">印刷が出ない・文字が欠けるときの手順 →</a>　<a href="editions.html#ticket-printing">本番発券の利用条件 →</a></p>
+        </section>
+
+        <section id="missing-tournament">
+          <h2>保存した大会が見つからない</h2>
+          <p>ホームで「絞り込みを解除」を押します。Plus以上で大会をグループに整理している場合は、該当するグループや「未分類」を展開します。</p>
+          <p>大会は一覧にあるものの「開く」が使えない場合は、<a href="getting-started.html#license-menu">ライセンス情報</a>を確認します。通常のシート管理モードの大会を開くにはEXが必要です。</p>
+          <p><a href="files.html#home">保存済み大会を探す手順 →</a>　<a href="files.html#transfer">別のPCや控えの.mgpackから大会を開く手順 →</a></p>
+        </section>
+        <p class="related-link"><a href="getting-started.html#preflight">本番前チェックへ →</a></p>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap footer"><a href="index.html#topics">← ガイドの機能一覧へ</a><a href="#top">ページの先頭へ ↑</a></footer>
+</body>
+</html>
