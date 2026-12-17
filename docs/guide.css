@@ -111,6 +111,7 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
 .detail-header p { max-width: 46em; margin-top: 13px; color: var(--muted); font-size: 1.04rem; }
 .detail-cover { grid-area: cover; margin: 0; }
 .detail-layout { display: grid; grid-template: "toc cover" "toc content" / minmax(200px, 225px) minmax(0, 1fr); gap: 20px clamp(18px, 3vw, 36px); align-items: start; margin-top: 26px; }
+.detail-layout-text { grid-template-areas: "toc content"; }
 .detail-toc { grid-area: toc; position: sticky; top: 18px; padding: 17px 19px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); }
 .detail-toc h2 { margin-bottom: 9px; font-size: 0.96rem; }
 .detail-toc ul { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 0.91rem; }
@@ -234,6 +235,7 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
   .quick-grid, .topic-grid { grid-template-columns: minmax(0, 1fr); gap: 9px; }
   .topic-group { padding-inline: 16px; }
   .detail-layout { grid-template: "cover" "toc" "content" / minmax(0, 1fr); }
+  .detail-layout-text { grid-template-areas: "toc" "content"; }
   .screen-key > div { grid-template-columns: minmax(0, 1fr); }
   .screen-key > div { gap: 3px; }
   .detail-toc { position: static; }
