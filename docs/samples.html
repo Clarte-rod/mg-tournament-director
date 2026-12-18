@@ -47,7 +47,7 @@
       <article class="platform-card">
         <p class="sample-format">.csv <span>取込はPlus以上</span></p>
         <h2>MIXストラクチャー</h2>
-        <p>NLH・PLO・Fixed Limit Hold’em・Studの4レベルと休憩1回。種目ごとに数値列を使い分ける例です。</p>
+        <p>WSOPの8ゲームMIXを参考にした24レベル・休憩9回。1レベルにNL/PL・FL・Studの条件をまとめています。</p>
         <a class="download-action" href="samples/structure-mix.csv" download>MIX CSVをダウンロード <span aria-hidden="true">↓</span></a>
         <a href="#mix">MIXの列の使い分け</a>
       </article>
@@ -243,8 +243,16 @@ Level,15,400,800,800,,false</code></pre></div>
         <p>レベル番号と休憩番号はアプリがそれぞれ付けます。CSVには受付締切の設定がないため、取り込んだ後に <a href="structure.html#late-registration">レイトレジスト締切</a> を確認してください。</p>
 
         <h3 id="mix">MIXの列の使い分け</h3>
-        <p>MIXでは、NL/PLのブラインド、FLのブラインドとLimits、Studのアンティ・Bring-in・Completionなどに専用列があります。各レベルで使う列に数値を入れ、使わない列は空欄にします。例えばPLOでアンティなしを示すには <code>PL Ante</code> に <code>0</code> を入れ、<code>NL Ante</code> は空欄にします。休憩では数値列をすべて空欄にします（時間は必須）。</p>
-        <p>サンプルの種目名は「メモ」で表示しています。各レベルに表示したい種目名に書き換えられます。</p>
+        <p>このテンプレートは2025年のWSOP $1,500 Eight Game Mix（6人卓）を参考にしています。6ハンドごとに種目を交代する形式で、共通のレベル時間・Limitsと、NL/PL・FL・Studそれぞれの条件を1行にまとめています。種目の交代は各卓で行います。</p>
+        <ul>
+          <li>初期スタックは25,000点を想定。レベル1〜15は40分、レベル16〜24は60分です。</li>
+          <li>休憩は15分、レベル9・21の後は60分。続けて進行できるようにレベル15の後にも15分の休憩を入れています。</li>
+          <li>レイトレジスト締切はレベル9終了を目安に、大会の設定で指定してください。初期スタックも大会の設定で入力します。</li>
+        </ul>
+        <div class="sample-code" role="region" tabindex="0" aria-label="MIX CSVの記入例"><pre><code>種別,時間（分）,Limits Small Bet,Limits Big Bet,NL/PL SB,NL/PL BB,NL Ante,PL Ante,FL SB,FL BB,FL Ante,Stud Ante,Stud Bring-in,Stud Completion,メモ,メモ表示フラグ
+Level,40,300,600,100,200,300,200,200,300,0,100,100,300,,false</code></pre></div>
+        <p><code>Limits Small Bet</code>・<code>Limits Big Bet</code> はFL・Studで共通のベット額です。NLとPLではブラインドを共有し、アンティはそれぞれの列に入力できます。使わない列は空欄、アンティなしは <code>0</code> とし、休憩行では数値列をすべて空欄にします（時間は必須）。</p>
+        <p>出典・進行表の詳細は <a href="https://wsop.gg-global-cdn.com/wsop/pdfs/structuresheets/structure_5771_24774.pdf">2025 WSOP Event #73 公式ストラクチャー（PDF）</a> を参照してください。</p>
         <p class="related-link"><a href="files.html#csv">CSV入出力ガイドへ →</a></p>
       </section>
     </div>
