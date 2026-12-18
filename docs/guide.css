@@ -270,6 +270,7 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.86rem; }
   .hero.wrap { width: calc(100% - 24px); }
   .hero-inner { gap: 24px; }
   .quick-grid a { padding: 14px; gap: 4px 8px; }
+  .masthead nav a.nav-terms { display: none; }
 }
 
 @media (max-width: 680px) {
