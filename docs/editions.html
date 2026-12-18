@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MG Tournament DirectorのFree・Plus・EXで使える機能を、基本運営、会場表示、卓管理、プライズ配分などの項目ごとに比較します。">
+  <meta name="description" content="MG Tournament DirectorのFree・Plus・EXの料金（予定）、購入方法、利用規約、機能の違いをご案内します。">
   <title>エディション別機能比較 | MG Tournament Director</title>
   <link rel="icon" href="branding/MGPD_logo_fav.svg" type="image/svg+xml">
   <link rel="stylesheet" href="guide.css?v=c4f0ed48">
@@ -26,13 +26,54 @@
     <header class="detail-header">
       <h1>エディション別機能比較</h1>
       <p>MG Tournament Directorの通常の大会で使える機能を、Free・Plus・EXで比較できます。上位エディションには下位エディションの機能が含まれます。</p>
+      <p><a href="#pricing">料金・購入方法</a> ・ <a href="#compare">機能一覧</a> ・ <a href="#usage-terms">利用規約</a></p>
     </header>
+    <section class="download-section" aria-labelledby="pricing">
+      <h2 id="pricing">料金・購入方法</h2>
+      <p class="detail-note">Plus・EXは買い切り（利用期限なし）です。表示価格は税込の目安で、正式な販売価格は未定です。</p>
+      <div class="platform-grid">
+        <article class="platform-card">
+          <div class="platform-card-title"><h3>Free</h3><span>0円</span></div>
+          <p>ホームゲームなどの基本的な大会運営に。EX TRIALで上位機能の一部も体験できます。</p>
+          <a class="download-action" href="download.html">無料ダウンロード <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="platform-card">
+          <div class="platform-card-title"><h3>Plus</h3><span>予定 1,000円程度（税込）</span></div>
+          <p>個人・非商用のサークル向け。表示のカスタマイズ、CSV入出力などを追加できます。</p>
+          <p><strong>BOOTH販売準備中 · Coming Soon</strong></p>
+        </article>
+        <article class="platform-card">
+          <div class="platform-card-title"><h3>EX</h3><span>予定 5,000円程度（税込）</span></div>
+          <p>店舗・商業イベント運営向け。商用利用に加え、配席、卓管理、Waitingなどの機能を利用できます。</p>
+          <p><strong>BOOTH販売準備中 · Coming Soon</strong></p>
+        </article>
+      </div>
+      <div class="download-help">
+        <h3>価格について</h3>
+        <p>個人開発のソフトウェアとして無理なく開発を続けられるよう、継続的な保守や個別の技術サポートの保証を省き、導入しやすい買い切り価格を予定しています。</p>
+      </div>
+      <div class="download-help" id="license-purchase">
+        <h3>ご利用・購入の流れ</h3>
+        <ol>
+          <li><a href="download.html#choose">GitHub Releasesからアプリ本体を無料ダウンロード</a>し、Windows・Macへインストールします。</li>
+          <li>購入前に必ずFreeと同梱の<a href="getting-started.html#try">EX TRIAL</a>で、使用予定のPC・モニター・音声機器・プリンターなどを確認します。<a href="getting-started.html#preflight">本番前チェック</a>もご覧ください。</li>
+          <li>販売開始後、BOOTHで希望するエディションのライセンス解除キー（<code>.mglicense</code> ファイル）を購入・ダウンロードします。</li>
+          <li>アプリのホーム画面で「ファイルを読み込む」から購入したファイルを選び、確認画面で「ライセンスを適用」を押すと、有料機能が利用できるようになります。適用後のエディションは「設定」→「バージョン情報」で確認できます。</li>
+        </ol>
+        <p>BOOTHのショップは現在準備中です。購入先は販売開始時にこのページでご案内します。</p>
+      </div>
+    </section>
     <section class="download-section edition-notes" aria-labelledby="usage-terms">
       <h2 id="usage-terms">利用規約</h2>
       <ul>
         <li><strong>個人利用</strong>：趣味や練習など、個人でご利用いただけます。</li>
         <li><strong>クラブ・ホームゲーム</strong>：非商用のクラブ活動やホームゲームにもご利用いただけます。</li>
-        <li><strong>商用利用</strong>：店舗での営業や事業として開催するイベントなどでの商用利用には、EXをご利用ください。</li>
+        <li><strong>商用利用</strong>：店舗での営業や事業として開催するイベントなどでの商用利用には、EXライセンスが必要です。</li>
+        <li><strong>現状有姿（As-Is）での提供</strong>：本ソフトウェアは個人開発によるものであり、現状有姿で提供します。特定の環境での完全な動作、無停止稼働、特定の目的への適合性は保証していません。</li>
+        <li><strong>事前の動作確認</strong>：Plus・EXの購入前には、必ずFreeおよび同梱のEX TRIALを利用し、ご自身のPC・モニター・プリンターなど、実際に使用する環境で動作をご確認ください。本番前にも動作確認と大会データの控え、代替手段の準備を行ってください。</li>
+        <li><strong>大会運営と免責事項</strong>：大会・イベントの進行や運営上の判断は利用者の責任で行ってください。本ソフトウェアの利用に伴う運営上のトラブルや損害について、開発者は法令上の責任が生じる場合を除き、賠償責任を負いません。開発者の軽過失により賠償責任を負う場合は、法令の定めに従い、通常かつ直接の損害を対象とします。故意または重大な過失による損害その他法令により制限できない責任には、この制限を適用しません。</li>
+        <li><strong>サポート方針</strong>：不具合の報告は受け付けます。初回正式リリースの公開から1年間を不具合調査・操作案内の対象期間とし、個人開発で可能な範囲で対応します。即時の回答・修正、個別環境への技術サポート、機能追加、将来にわたる継続的な保守は保証しません。</li>
+        <li><strong>本番チケット発券</strong>：EXの実験的な付随機能であり、印刷結果の保証と通常サポートの対象外です。購入前に固定サンプルで印刷をお試しください。<a href="#ticket-printing">本番チケット発券の利用条件</a></li>
       </ul>
     </section>
     <section class="download-section" aria-labelledby="compare">
@@ -214,7 +255,7 @@
       <ul>
         <li id="free-display"><strong>Freeの画面カスタマイズ</strong>では、組み込みの配色を大会ごとに選べます。同梱のEX TRIALでは、背景や詳細表示などの一部のPlus機能も試せます。</li>
         <li id="trial"><strong>EX TRIAL</strong>では、同梱の体験大会で配席、Waiting、プライズ割合などを試せます。自分のシート管理モードの大会を新規作成するにはEXが必要です。EX TRIALでは固定サンプルの印刷を試せます。 <a href="getting-started.html#try">EX TRIALの始め方</a></li>
-        <li id="ticket-printing"><strong>本番チケット発券</strong>はEX向けの実験機能です。OS・ドライバー・プリンターの組み合わせによって印刷結果が変わり、通常サポートの対象外です。 <a href="tickets.html">チケット設定とテスト印刷</a></li>
+        <li id="ticket-printing"><strong>本番チケット発券</strong>はEX向けの実験機能です。OS・ドライバー・プリンターの組み合わせによって印刷結果が変わるため、動作保証・通常サポートの対象外です。購入前にFreeまたはEX TRIALの固定サンプルで、実際のプリンターを使って印刷をお試しください。 <a href="tickets.html">チケット設定とテスト印刷</a></li>
       </ul>
     </section>
   </main>
