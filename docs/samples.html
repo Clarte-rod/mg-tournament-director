@@ -40,7 +40,7 @@
       <article class="platform-card">
         <p class="sample-format">.csv <span>取込はPlus以上</span></p>
         <h2>NLHストラクチャー</h2>
-        <p>8レベル・休憩2回。アンティなしの開始行、アンティ付きの行、タイマーに出すメモの例が入っています。</p>
+        <p>WSOPの$1,000 NLHを参考にした36レベル・休憩9回。ビッグブラインドアンティとカラーアップのメモが入っています。</p>
         <a class="download-action" href="samples/structure-nlh.csv" download>NLH CSVをダウンロード <span aria-hidden="true">↓</span></a>
         <a href="#structure-csv">CSVの取り込みと書き方</a>
       </article>
@@ -223,18 +223,28 @@
             <span class="click-target at-edge" style="--left: 84.93%; --top: 67.67%; --width: 10.21%; --height: 4.89%" aria-hidden="true"><span class="click-number">2</span></span>
           </a>
           <figcaption><ul>
-            <li><span class="click-number">1</span><span>取り込み件数を確認。NLHの例ではレベル8行と休憩2行です。</span></li>
+            <li><span class="click-number">1</span><span>取り込み件数を確認。配布中のNLHテンプレートはレベル36行と休憩9行の計45件です。画面例では10件です。</span></li>
             <li><span class="click-number">2</span><span>「CSV取込を確定」</span></li>
           </ul></figcaption>
         </figure>
         <p class="detail-note">確定すると現在のストラクチャーが入れ替わります。開始後に確定するとタイマーが初期化され、大会は開始前に戻ります。練習用か新規の大会で試すと、既存の進行表を保てます。</p>
 
         <h3>NLHの列と記入例</h3>
+        <p>このテンプレートは2025年のWSOP $1,000 No-Limit Hold’em（Event #84）を参考にしています。初期スタックは20,000点を想定し、全36レベルを30分、アンティをBBと同額にしています。</p>
+        <ul>
+          <li>レベル4・7・10・14・18・20・24・28・32の後に15分の休憩を設定。レベル10・14・20の後はカラーアップ（小額チップの整理）のメモを表示します。</li>
+          <li>前半の休憩は公式進行表を参考にし、後半は連続して運営できるように休憩を設定しています。開催時間や人数に応じて休憩を調整できます。</li>
+          <li>レイトレジスト締切はレベル10直後の休憩終了を目安に、大会の設定で指定してください。初期スタックも大会の設定で入力します。</li>
+        </ul>
+        <p>出典・進行表の詳細は <a href="https://wsop.gg-global-cdn.com/wsop/pdfs/structuresheets/structure_5771_24785.pdf">2025 WSOP Event #84 公式ストラクチャー（PDF）</a> を参照してください。</p>
         <p>1行目の見出しを残し、その下に進行順で並べます。時間やチップ数は整数で入力し、チップ数に桁区切りのカンマを入れず、カンマ区切りのCSV UTF-8で保存します。</p>
         <div class="sample-code" role="region" tabindex="0" aria-label="NLH CSVの記入例"><pre><code>種別,時間（分）,SB,BB,Ante,メモ,メモ表示フラグ
-Level,15,100,200,0,アンティなし,false
-Break,10,,,,レイトレジスト終了前の休憩,true
-Level,15,400,800,800,,false</code></pre></div>
+Level,30,100,100,100,,false
+Level,30,100,200,200,,false
+Level,30,200,300,300,,false
+Level,30,200,400,400,,false
+Break,15,,,,休憩,true
+Level,30,300,500,500,,false</code></pre></div>
         <dl class="screen-key">
           <div><dt>種別・時間（分）</dt><dd><code>Level</code> はブラインドのある行、<code>Break</code> は休憩。時間はどちらも1分以上です。</dd></div>
           <div><dt>SB・BB・Ante</dt><dd><code>Level</code> ではSB・BBを入力し、アンティなしは <code>0</code>。<code>Break</code> では3列とも空欄にします。</dd></div>
